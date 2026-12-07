@@ -1,0 +1,432 @@
+{
+  "id": "unit-11",
+  "title": "Unidade 11 · Discovery and Invention",
+  "description": "Revisão curta de Discovery and Invention. 5 partes, 3 variações e 2 questões por sessão. Exercícios inéditos baseados nos conteúdos da unidade.",
+  "sections": [
+    {
+      "id": "part-1",
+      "title": "Parte I · Listening",
+      "topic": "Compreensão e respostas em situações do dia a dia",
+      "summary": "Ouça a fala em inglês e escolha a resposta mais adequada. Identifique a intenção: convite, pedido, pergunta ou comentário. A voz é sintética, gerada pelo navegador.",
+      "formula": "intenção + contexto → resposta adequada",
+      "examples": [
+        "What is this device used for?",
+        "It measures the temperature."
+      ],
+      "sourceParts": "Parte I • resposta a falas • revisão curta, não é a prova integral",
+      "variations": {
+        "A": [
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "What is this device used for?",
+            "options": [
+              "It measures the temperature.",
+              "It is on the kitchen table.",
+              "I have had it for a week."
+            ],
+            "answers": ["It measures the temperature."],
+            "explanation": "Used for pergunta a função do aparelho.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "What is this device used for? — It measures the temperature.",
+            "id": "u11-p1-A-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "Could you show me how to switch this on?",
+            "options": [
+              "It was an exciting experiment.",
+              "I would buy the cheaper one.",
+              "Yes, press and hold this button."
+            ],
+            "answers": ["Yes, press and hold this button."],
+            "explanation": "A resposta explica a ação necessária para ligar o equipamento.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "Could you show me how to switch this on? — Yes, press and hold this button.",
+            "id": "u11-p1-A-2"
+          }
+        ],
+        "B": [
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "Who invented this machine?",
+            "options": [
+              "There are a few in the cupboard.",
+              "A team of engineers designed it.",
+              "It costs about a hundred pounds."
+            ],
+            "answers": ["A team of engineers designed it."],
+            "explanation": "Who pede a pessoa ou grupo responsável pela invenção.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "Who invented this machine? — A team of engineers designed it.",
+            "id": "u11-p1-B-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "My laptop is not connecting to the internet.",
+            "options": [
+              "Try restarting the router.",
+              "The first one was built in 1950.",
+              "I have already eaten."
+            ],
+            "answers": ["Try restarting the router."],
+            "explanation": "A sugestão responde ao problema de conexão.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "My laptop is not connecting to the internet. — Try restarting the router.",
+            "id": "u11-p1-B-2"
+          }
+        ],
+        "C": [
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "Is this the laboratory where you work?",
+            "options": [
+              "No, I have never eaten it.",
+              "It is too small to wear.",
+              "Yes, I do most of my research here."
+            ],
+            "answers": ["Yes, I do most of my research here."],
+            "explanation": "Where refere-se ao local; a resposta confirma o laboratório.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "Is this the laboratory where you work? — Yes, I do most of my research here.",
+            "id": "u11-p1-C-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "Could I use your charger for a few minutes?",
+            "options": [
+              "It might be sunny tomorrow.",
+              "Sure, it is beside the lamp.",
+              "I studied history at university."
+            ],
+            "answers": ["Sure, it is beside the lamp."],
+            "explanation": "A resposta permite o empréstimo do carregador e informa onde está.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "Could I use your charger for a few minutes? — Sure, it is beside the lamp.",
+            "id": "u11-p1-C-2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-2",
+      "title": "Parte II · Vocabulary",
+      "topic": "Vocabulário: Discovery and Invention",
+      "summary": "Use o contexto para identificar o significado. Na parte de completar, escreva a palavra ou expressão inteira, mantendo a letra inicial indicada.",
+      "formula": "contexto → significado → forma correta",
+      "examples": [
+        "My phone battery is low. Where is my charger?",
+        "I type letters using the keyboard."
+      ],
+      "sourceParts": "Parte II • múltipla escolha • revisão curta, não é a prova integral",
+      "variations": {
+        "A": [
+          {
+            "type": "choice",
+            "prompt": "My phone battery is low. Where is my ___?",
+            "options": ["charger", "keyboard", "printer"],
+            "answers": ["charger"],
+            "explanation": "Neste contexto, “charger” significa carregador. My phone battery is low. Where is my charger?",
+            "rule": "charger: carregador. Observe a posição e o significado no contexto.",
+            "example": "Plug the charger into the socket to charge your tablet.",
+            "id": "u11-p2-A-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "The separate device with letter keys that I use to type is the ___.",
+            "options": ["screen", "speaker", "keyboard"],
+            "answers": ["keyboard"],
+            "explanation": "Keyboard é o dispositivo com teclas de letras usado para digitar. Screen é a tela e speaker é o alto-falante.",
+            "rule": "keyboard: teclado. Observe a posição e o significado no contexto.",
+            "example": "Some keys on my computer keyboard do not work.",
+            "id": "u11-p2-A-2"
+          }
+        ],
+        "B": [
+          {
+            "type": "choice",
+            "prompt": "The image on my computer ___ is too dark.",
+            "options": ["charger", "screen", "mouse"],
+            "answers": ["screen"],
+            "explanation": "Neste contexto, “screen” significa tela. The image on my computer screen is too dark.",
+            "rule": "screen: tela. Observe a posição e o significado no contexto.",
+            "example": "Touch the phone screen to open the app.",
+            "id": "u11-p2-B-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "The telephone was an important ___.",
+            "options": ["invention", "invent", "inventive"],
+            "answers": ["invention"],
+            "explanation": "Neste contexto, “invention” significa invenção. The telephone was an important invention.",
+            "rule": "invention: invenção. Observe a posição e o significado no contexto.",
+            "example": "Her new machine is a useful invention.",
+            "id": "u11-p2-B-2"
+          }
+        ],
+        "C": [
+          {
+            "type": "choice",
+            "prompt": "The ___ of a new species excited the scientists.",
+            "options": ["discover", "discovered", "discovery"],
+            "answers": ["discovery"],
+            "explanation": "Neste contexto, “discovery” significa descoberta. The discovery of a new species excited the scientists.",
+            "rule": "discovery: descoberta. Observe a posição e o significado no contexto.",
+            "example": "The team made a surprising discovery in the cave.",
+            "id": "u11-p2-C-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "The scientists are doing ___ into cleaner energy.",
+            "options": ["retirement", "research", "receipt"],
+            "answers": ["research"],
+            "explanation": "Neste contexto, “research” significa pesquisa. The scientists are doing research into cleaner energy.",
+            "rule": "research: pesquisa. Observe a posição e o significado no contexto.",
+            "example": "Medical research helps us understand diseases.",
+            "id": "u11-p2-C-2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-3",
+      "title": "Parte III · Word completion",
+      "topic": "Vocabulário: Discovery and Invention",
+      "summary": "Use o contexto para identificar o significado. Na parte de completar, escreva a palavra ou expressão inteira, mantendo a letra inicial indicada.",
+      "formula": "contexto → significado → forma correta",
+      "examples": [
+        "My phone battery is low. Where is my charger?",
+        "I type letters using the keyboard."
+      ],
+      "sourceParts": "Parte III • completar palavras • revisão curta, não é a prova integral",
+      "variations": {
+        "A": [
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"c\".\nPlug the ___ into the socket to charge your tablet.\nc______",
+            "answers": ["charger"],
+            "explanation": "A resposta é “charger” (carregador). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "charger: carregador. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "My phone battery is low. Where is my charger?",
+            "id": "u11-p3-A-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"k\".\nSome keys on my computer ___ do not work.\nk_______",
+            "answers": ["keyboard"],
+            "explanation": "A resposta é “keyboard” (teclado). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "keyboard: teclado. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "I type letters using the keyboard.",
+            "id": "u11-p3-A-2"
+          }
+        ],
+        "B": [
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"s\".\nTouch the phone ___ to open the app.\ns_____",
+            "answers": ["screen"],
+            "explanation": "A resposta é “screen” (tela). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "screen: tela. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "The image on my computer screen is too dark.",
+            "id": "u11-p3-B-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"i\".\nHer new machine is a useful ___.\ni________",
+            "answers": ["invention"],
+            "explanation": "A resposta é “invention” (invenção). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "invention: invenção. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "The telephone was an important invention.",
+            "id": "u11-p3-B-2"
+          }
+        ],
+        "C": [
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"d\".\nThe team made a surprising ___ in the cave.\nd________",
+            "answers": ["discovery"],
+            "explanation": "A resposta é “discovery” (descoberta). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "discovery: descoberta. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "The discovery of a new species excited the scientists.",
+            "id": "u11-p3-C-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"r\".\nMedical ___ helps us understand diseases.\nr_______",
+            "answers": ["research"],
+            "explanation": "A resposta é “research” (pesquisa). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "research: pesquisa. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "The scientists are doing research into cleaner energy.",
+            "id": "u11-p3-C-2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-4",
+      "title": "Parte IV · Grammar",
+      "topic": "Orações relativas e artigos",
+      "summary": "Use who/that para pessoas e which/that para coisas em orações relativas definidoras; where indica lugar. A/an introduz um substantivo singular não específico, conforme o som inicial. The identifica algo específico ou já mencionado. Generalizações com plurais normalmente dispensam artigo. Referência: Grammar Focus, unidade 11, página 164 da apostila.",
+      "formula": "pessoa + who • coisa + which • lugar + where • a/an/the",
+      "examples": [
+        "A scientist is someone who investigates questions.",
+        "I bought a laptop. The laptop is very light."
+      ],
+      "sourceParts": "Parte IV • gramática em contexto • revisão curta, não é a prova integral",
+      "variations": {
+        "A": [
+          {
+            "type": "choice",
+            "prompt": "A scientist is someone ___ studies the natural world.",
+            "options": ["who", "where", "which"],
+            "answers": ["who"],
+            "explanation": "Someone se refere a uma pessoa, por isso usamos who.",
+            "rule": "pessoa + who + verbo",
+            "example": "She is the engineer who helped us.",
+            "id": "u11-p4-A-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "This is the laboratory ___ I work.",
+            "options": ["who", "what", "where"],
+            "answers": ["where"],
+            "explanation": "Laboratory é um lugar; where introduz a relação de local.",
+            "rule": "lugar + where",
+            "example": "This is the school where I studied.",
+            "id": "u11-p4-A-2"
+          }
+        ],
+        "B": [
+          {
+            "type": "choice",
+            "prompt": "I bought ___ umbrella because it was raining.",
+            "options": ["the an", "an", "a"],
+            "answers": ["an"],
+            "explanation": "Umbrella começa com som vocálico; uma unidade não específica pede an.",
+            "rule": "an + som vocálico",
+            "example": "She has an old computer.",
+            "id": "u11-p4-B-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "I ordered a printer yesterday. ___ printer arrived today.",
+            "options": ["The", "A", "An"],
+            "answers": ["The"],
+            "explanation": "O objeto já foi mencionado e agora é específico.",
+            "rule": "the para referência já conhecida",
+            "example": "I saw a dog. The dog was small.",
+            "id": "u11-p4-B-2"
+          }
+        ],
+        "C": [
+          {
+            "type": "choice",
+            "prompt": "In general, ___ computers can store large amounts of information.",
+            "options": ["a", "an", "— (no article)"],
+            "answers": ["— (no article)"],
+            "explanation": "Computers é plural usado em generalização; não leva a/an.",
+            "rule": "plural genérico sem artigo",
+            "example": "Phones are useful.",
+            "id": "u11-p4-C-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "This is a device ___ can detect smoke.",
+            "options": ["where", "which", "who"],
+            "answers": ["which"],
+            "explanation": "Device é uma coisa; which funciona como sujeito da relativa.",
+            "rule": "coisa + which + verbo",
+            "example": "I use an app which tracks exercise.",
+            "id": "u11-p4-C-2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-5",
+      "title": "Parte V · Sentence transformation",
+      "topic": "Orações relativas e artigos",
+      "summary": "Use who/that para pessoas e which/that para coisas em orações relativas definidoras; where indica lugar. A/an introduz um substantivo singular não específico, conforme o som inicial. The identifica algo específico ou já mencionado. Generalizações com plurais normalmente dispensam artigo. Referência: Grammar Focus, unidade 11, página 164 da apostila.",
+      "formula": "pessoa + who • coisa + which • lugar + where • a/an/the",
+      "examples": [
+        "A scientist is someone who investigates questions.",
+        "I bought a laptop. The laptop is very light."
+      ],
+      "sourceParts": "Parte V • transformação, até 3 palavras • revisão curta, não é a prova integral",
+      "variations": {
+        "A": [
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words.\nA programmer is a person. This person writes software.\nA programmer is a person ___ software.",
+            "answers": ["who writes", "that writes"],
+            "explanation": "Who liga as frases e retoma person como sujeito.",
+            "rule": "pessoa + who + verbo",
+            "example": "A doctor is someone who helps patients.",
+            "maxWords": 3,
+            "id": "u11-p5-A-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words.\nThis is the building. The team works here.\nThis is the building ___ works.",
+            "answers": ["where the team"],
+            "explanation": "Where liga o lugar à ação que acontece nele.",
+            "rule": "lugar + where + oração",
+            "example": "This is the lab where she works.",
+            "maxWords": 3,
+            "id": "u11-p5-A-2"
+          }
+        ],
+        "B": [
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words.\nI bought a camera. It takes underwater photographs.\nI bought a camera ___ underwater photographs.",
+            "answers": ["which takes", "that takes"],
+            "explanation": "Which retoma uma coisa e funciona como sujeito.",
+            "rule": "coisa + which + verbo",
+            "example": "This is a tool which cuts metal.",
+            "maxWords": 3,
+            "id": "u11-p5-B-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words.\nThe engineer helped me. She lives next door.\nThe engineer ___ next door helped me.",
+            "answers": ["who lives", "that lives"],
+            "explanation": "A oração relativa identifica a engenheira; who ou that retoma a pessoa e lives concorda com ela.",
+            "rule": "pessoa + who/that + verbo",
+            "example": "The engineer who works here helped me.",
+            "maxWords": 3,
+            "id": "u11-p5-B-2"
+          }
+        ],
+        "C": [
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words.\nIt is a useful invention. I use it every day.\nIt is a useful invention ___ every day.",
+            "answers": ["that I use", "which I use", "I use"],
+            "explanation": "That introduz a relativa e funciona como objeto de use.",
+            "rule": "coisa + that + sujeito + verbo",
+            "example": "This is a tool that I use.",
+            "maxWords": 3,
+            "id": "u11-p5-C-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words. Use the word THE without changing it.\nI bought a laptop yesterday. It was expensive.\n___ I bought yesterday was expensive.",
+            "answers": ["The laptop"],
+            "explanation": "O laptop já foi mencionado e é identificado pela oração I bought yesterday: usamos the.",
+            "rule": "the + substantivo específico",
+            "example": "I saw a cat. The cat was black.",
+            "maxWords": 3,
+            "requiredWord": "the",
+            "id": "u11-p5-C-2"
+          }
+        ]
+      }
+    }
+  ]
+}

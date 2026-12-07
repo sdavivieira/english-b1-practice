@@ -1,0 +1,435 @@
+{
+  "id": "unit-12",
+  "title": "Unidade 12 · Characters",
+  "description": "Revisão curta de Characters. 5 partes, 3 variações e 2 questões por sessão. Exercícios inéditos baseados nos conteúdos da unidade.",
+  "sections": [
+    {
+      "id": "part-1",
+      "title": "Parte I · Listening",
+      "topic": "Compreensão e respostas em situações do dia a dia",
+      "summary": "Ouça a fala em inglês e escolha a resposta mais adequada. Identifique a intenção: convite, pedido, pergunta ou comentário. A voz é sintética, gerada pelo navegador.",
+      "formula": "intenção + contexto → resposta adequada",
+      "examples": [
+        "What is your new neighbour like?",
+        "She is friendly and very helpful."
+      ],
+      "sourceParts": "Parte I • resposta a falas • revisão curta, não é a prova integral",
+      "variations": {
+        "A": [
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "What is your new neighbour like?",
+            "options": [
+              "She is friendly and very helpful.",
+              "She likes watching films.",
+              "She is at the supermarket."
+            ],
+            "answers": ["She is friendly and very helpful."],
+            "explanation": "What is someone like pergunta características pessoais, não preferências ou localização.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "What is your new neighbour like? — She is friendly and very helpful.",
+            "id": "u12-p1-A-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "Why did you miss the beginning of the film?",
+            "options": [
+              "I will get there tomorrow.",
+              "It is the most exciting part.",
+              "The bus had broken down."
+            ],
+            "answers": ["The bus had broken down."],
+            "explanation": "A resposta explica um acontecimento anterior que causou o atraso.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "Why did you miss the beginning of the film? — The bus had broken down.",
+            "id": "u12-p1-A-2"
+          }
+        ],
+        "B": [
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "What did Tom say about the trip?",
+            "options": [
+              "The charger is beside the lamp.",
+              "He said that he had enjoyed it.",
+              "He usually travels by train."
+            ],
+            "answers": ["He said that he had enjoyed it."],
+            "explanation": "A pergunta pede o relato do que Tom disse.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "What did Tom say about the trip? — He said that he had enjoyed it.",
+            "id": "u12-p1-B-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "Is your dog usually this quiet?",
+            "options": [
+              "No, he normally barks at visitors.",
+              "It was invented in France.",
+              "I would choose the blue one."
+            ],
+            "answers": ["No, he normally barks at visitors."],
+            "explanation": "A pergunta trata do comportamento do cachorro; a resposta compara com o habitual.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "Is your dog usually this quiet? — No, he normally barks at visitors.",
+            "id": "u12-p1-B-2"
+          }
+        ],
+        "C": [
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "You look upset. What happened?",
+            "options": [
+              "I am meeting her next Friday.",
+              "It is made of cotton.",
+              "I realised I had left my wallet at home."
+            ],
+            "answers": ["I realised I had left my wallet at home."],
+            "explanation": "A resposta relata a descoberta de um problema e uma ação anterior a ela.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "You look upset. What happened? — I realised I had left my wallet at home.",
+            "id": "u12-p1-C-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "Would you describe your brother as patient?",
+            "options": [
+              "No, he works at a bank.",
+              "Yes, he never gets angry when people take a long time.",
+              "Yes, he is taller than me."
+            ],
+            "answers": [
+              "Yes, he never gets angry when people take a long time."
+            ],
+            "explanation": "A resposta descreve paciência, a característica perguntada.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "Would you describe your brother as patient? — Yes, he never gets angry when people take a long time.",
+            "id": "u12-p1-C-2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-2",
+      "title": "Parte II · Vocabulary",
+      "topic": "Vocabulário: Characters",
+      "summary": "Use o contexto para identificar o significado. Na parte de completar, escreva a palavra ou expressão inteira, mantendo a letra inicial indicada.",
+      "formula": "contexto → significado → forma correta",
+      "examples": [
+        "Our teacher explains things again without getting angry. She is patient.",
+        "He shares his time and money with others. He is generous."
+      ],
+      "sourceParts": "Parte II • múltipla escolha • revisão curta, não é a prova integral",
+      "variations": {
+        "A": [
+          {
+            "type": "choice",
+            "prompt": "Our teacher explains things again without getting angry. She is ___.",
+            "options": ["patient", "impatient", "selfish"],
+            "answers": ["patient"],
+            "explanation": "Neste contexto, “patient” significa paciente. Our teacher explains things again without getting angry. She is patient.",
+            "rule": "patient: paciente. Observe a posição e o significado no contexto.",
+            "example": "Please be patient while I learn; I need a little more time.",
+            "id": "u12-p2-A-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "He shares his time and money with others. He is ___.",
+            "options": ["selfish", "rude", "generous"],
+            "answers": ["generous"],
+            "explanation": "Neste contexto, “generous” significa generoso. He shares his time and money with others. He is generous.",
+            "rule": "generous: generoso. Observe a posição e o significado no contexto.",
+            "example": "It was generous of you to give so much to the charity.",
+            "id": "u12-p2-A-2"
+          }
+        ],
+        "B": [
+          {
+            "type": "choice",
+            "prompt": "She always tells the truth. She is ___.",
+            "options": ["lazy", "honest", "dishonest"],
+            "answers": ["honest"],
+            "explanation": "Neste contexto, “honest” significa honesto. She always tells the truth. She is honest.",
+            "rule": "honest: honesto. Observe a posição e o significado no contexto.",
+            "example": "An honest person does not lie to get an advantage.",
+            "id": "u12-p2-B-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "He feels nervous about talking to people he does not know. He is ___.",
+            "options": ["shy", "confident", "selfish"],
+            "answers": ["shy"],
+            "explanation": "Neste contexto, “shy” significa tímido. He feels nervous about talking to people he does not know. He is shy.",
+            "rule": "shy: tímido. Observe a posição e o significado no contexto.",
+            "example": "The shy child spoke very quietly to the visitor.",
+            "id": "u12-p2-B-2"
+          }
+        ],
+        "C": [
+          {
+            "type": "choice",
+            "prompt": "The cat has thick white ___.",
+            "options": ["feathers", "scales", "fur"],
+            "answers": ["fur"],
+            "explanation": "Neste contexto, “fur” significa pelo de animal. The cat has thick white fur.",
+            "rule": "fur: pelo de animal. Observe a posição e o significado no contexto.",
+            "example": "The fox has soft red fur.",
+            "id": "u12-p2-C-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "Birds have ___ covering their bodies.",
+            "options": ["scales", "feathers", "fur"],
+            "answers": ["feathers"],
+            "explanation": "Neste contexto, “feathers” significa penas. Birds have feathers covering their bodies.",
+            "rule": "feathers: penas. Observe a posição e o significado no contexto.",
+            "example": "The parrot has bright green feathers.",
+            "id": "u12-p2-C-2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-3",
+      "title": "Parte III · Word completion",
+      "topic": "Vocabulário: Characters",
+      "summary": "Use o contexto para identificar o significado. Na parte de completar, escreva a palavra ou expressão inteira, mantendo a letra inicial indicada.",
+      "formula": "contexto → significado → forma correta",
+      "examples": [
+        "Our teacher explains things again without getting angry. She is patient.",
+        "He shares his time and money with others. He is generous."
+      ],
+      "sourceParts": "Parte III • completar palavras • revisão curta, não é a prova integral",
+      "variations": {
+        "A": [
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"p\".\nPlease be ___ while I learn; I need a little more time.\np______",
+            "answers": ["patient"],
+            "explanation": "A resposta é “patient” (paciente). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "patient: paciente. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "Our teacher explains things again without getting angry. She is patient.",
+            "id": "u12-p3-A-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"g\".\nIt was ___ of you to give so much to the charity.\ng_______",
+            "answers": ["generous"],
+            "explanation": "A resposta é “generous” (generoso). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "generous: generoso. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "He shares his time and money with others. He is generous.",
+            "id": "u12-p3-A-2"
+          }
+        ],
+        "B": [
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"h\".\nAn ___ person does not lie to get an advantage.\nh_____",
+            "answers": ["honest"],
+            "explanation": "A resposta é “honest” (honesto). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "honest: honesto. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "She always tells the truth. She is honest.",
+            "id": "u12-p3-B-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"s\".\nThe ___ child spoke very quietly to the visitor.\ns__",
+            "answers": ["shy"],
+            "explanation": "A resposta é “shy” (tímido). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "shy: tímido. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "He feels nervous about talking to people he does not know. He is shy.",
+            "id": "u12-p3-B-2"
+          }
+        ],
+        "C": [
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"f\".\nThe fox has soft red ___.\nf__",
+            "answers": ["fur"],
+            "explanation": "A resposta é “fur” (pelo de animal). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "fur: pelo de animal. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "The cat has thick white fur.",
+            "id": "u12-p3-C-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"f\".\nThe parrot has bright green ___.\nf_______",
+            "answers": ["feathers"],
+            "explanation": "A resposta é “feathers” (penas). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "feathers: penas. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "Birds have feathers covering their bodies.",
+            "id": "u12-p3-C-2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-4",
+      "title": "Parte IV · Grammar",
+      "topic": "Past perfect e reported speech",
+      "summary": "O past perfect mostra uma ação anterior a outra no passado: had + particípio. No discurso indireto após said/told no passado, present simple costuma passar a past simple, will a would e can a could. Ajuste pronomes e expressões de tempo conforme quem relata e quando. Referência: Grammar Focus, unidade 12, página 166 da apostila.",
+      "formula": "had + particípio • said (that) • told + pessoa",
+      "examples": [
+        "The train had left when I arrived.",
+        "She said that she was tired."
+      ],
+      "sourceParts": "Parte IV • gramática em contexto • revisão curta, não é a prova integral",
+      "variations": {
+        "A": [
+          {
+            "type": "choice",
+            "prompt": "When I reached the station, the train ___ already left.",
+            "options": ["had", "has", "was"],
+            "answers": ["had"],
+            "explanation": "A partida foi anterior à chegada, ambas no passado.",
+            "rule": "had + particípio",
+            "example": "The film had started when I arrived.",
+            "id": "u12-p4-A-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "Mia was hungry because she ___ breakfast that morning.",
+            "options": ["has not eaten", "did not ate", "had not eaten"],
+            "answers": ["had not eaten"],
+            "explanation": "Não comer ocorreu antes de sentir fome no passado.",
+            "rule": "had not + particípio",
+            "example": "He was tired because he had not slept.",
+            "id": "u12-p4-A-2"
+          }
+        ],
+        "B": [
+          {
+            "type": "choice",
+            "prompt": "Yesterday, Leo said, \"I am tired.\" Later that day I reported: Leo said he ___ tired.",
+            "options": ["has", "was", "is being"],
+            "answers": ["was"],
+            "explanation": "Após said no passado, am passa a was neste relato.",
+            "rule": "am/is → was no reported speech",
+            "example": "She said she was happy.",
+            "id": "u12-p4-B-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "Ana said, \"I will help.\" I reported her promise: Ana said she ___ help.",
+            "options": ["would", "will to", "had"],
+            "answers": ["would"],
+            "explanation": "Will costuma mudar para would depois de said no passado.",
+            "rule": "will → would",
+            "example": "He said he would call.",
+            "id": "u12-p4-B-2"
+          }
+        ],
+        "C": [
+          {
+            "type": "choice",
+            "prompt": "Sam said, \"I can swim.\" I reported: Sam said he ___ swim.",
+            "options": ["can to", "had", "could"],
+            "answers": ["could"],
+            "explanation": "Can passa a could no relato no passado.",
+            "rule": "can → could",
+            "example": "She said she could drive.",
+            "id": "u12-p4-C-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "The room was empty. Everyone ___ home before I arrived.",
+            "options": ["goes", "had gone", "has gone"],
+            "answers": ["had gone"],
+            "explanation": "A saída aconteceu antes de outra ação passada.",
+            "rule": "had + particípio",
+            "example": "They had left before noon.",
+            "id": "u12-p4-C-2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-5",
+      "title": "Parte V · Sentence transformation",
+      "topic": "Past perfect e reported speech",
+      "summary": "O past perfect mostra uma ação anterior a outra no passado: had + particípio. No discurso indireto após said/told no passado, present simple costuma passar a past simple, will a would e can a could. Ajuste pronomes e expressões de tempo conforme quem relata e quando. Referência: Grammar Focus, unidade 12, página 166 da apostila.",
+      "formula": "had + particípio • said (that) • told + pessoa",
+      "examples": [
+        "The train had left when I arrived.",
+        "She said that she was tired."
+      ],
+      "sourceParts": "Parte V • transformação, até 3 palavras • revisão curta, não é a prova integral",
+      "variations": {
+        "A": [
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words. Use the word HAD without changing it.\nFirst, the shop closed. Then I arrived.\nThe shop ___ before I arrived.",
+            "answers": ["had closed"],
+            "explanation": "Past perfect marca o evento anterior à chegada.",
+            "rule": "had + particípio",
+            "example": "The café had closed before we got there.",
+            "maxWords": 3,
+            "requiredWord": "had",
+            "id": "u12-p5-A-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words. Use reported speech with tense backshift.\n\"I am nervous,\" Kate said.\nKate said that she ___ .",
+            "answers": ["was nervous"],
+            "explanation": "Am muda para was no relato com said.",
+            "rule": "present simple → past simple",
+            "example": "He said he was tired.",
+            "maxWords": 3,
+            "id": "u12-p5-A-2"
+          }
+        ],
+        "B": [
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words. Use reported speech with tense backshift.\n\"I will call you,\" Ben said to me.\nBen told me that he ___ me.",
+            "answers": ["would call"],
+            "explanation": "Will passa a would e you vira me pela perspectiva de quem relata.",
+            "rule": "will → would",
+            "example": "She said she would visit.",
+            "maxWords": 3,
+            "id": "u12-p5-B-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words. Use reported speech with tense backshift.\n\"I can speak French,\" Eva said.\nEva said that she ___ French.",
+            "answers": ["could speak"],
+            "explanation": "Can passa a could no discurso indireto no passado.",
+            "rule": "can → could",
+            "example": "He said he could swim.",
+            "maxWords": 3,
+            "id": "u12-p5-B-2"
+          }
+        ],
+        "C": [
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words. Use the word HAD without changing it.\nFirst, I lost my keys. Then I noticed.\nI noticed that I ___ my keys.",
+            "answers": ["had lost"],
+            "explanation": "A perda antecede o momento em que a pessoa percebeu.",
+            "rule": "had + particípio",
+            "example": "I realised I had forgotten my bag.",
+            "maxWords": 3,
+            "requiredWord": "had",
+            "id": "u12-p5-C-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words. Use reported speech with tense backshift.\n\"I like animals,\" Dan said.\nDan said that he ___ animals.",
+            "answers": ["liked"],
+            "explanation": "Like passa a liked no relato no passado.",
+            "rule": "present simple → past simple",
+            "example": "She said she loved dogs.",
+            "maxWords": 3,
+            "id": "u12-p5-C-2"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,440 @@
+{
+  "id": "unit-3",
+  "title": "Unidade 3 · Money",
+  "description": "Revisão curta de Money. 5 partes, 3 variações e 2 questões por sessão. Exercícios inéditos baseados nos conteúdos da unidade.",
+  "sections": [
+    {
+      "id": "part-1",
+      "title": "Parte I · Listening",
+      "topic": "Compreensão e respostas em situações do dia a dia",
+      "summary": "Ouça a fala em inglês e escolha a resposta mais adequada. Identifique a intenção: convite, pedido, pergunta ou comentário. A voz é sintética, gerada pelo navegador.",
+      "formula": "intenção + contexto → resposta adequada",
+      "examples": [
+        "Could I pay by card, please?",
+        "Yes, put your card in the machine."
+      ],
+      "sourceParts": "Parte I • resposta a falas • revisão curta, não é a prova integral",
+      "variations": {
+        "A": [
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "Could I pay by card, please?",
+            "options": [
+              "Yes, put your card in the machine.",
+              "I bought it last year.",
+              "It is on Tuesday."
+            ],
+            "answers": ["Yes, put your card in the machine."],
+            "explanation": "A pergunta trata da forma de pagamento; a resposta explica como usar o cartão.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "Could I pay by card, please? — Yes, put your card in the machine.",
+            "id": "u3-p1-A-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "Have you paid the electricity bill yet?",
+            "options": [
+              "Yes, it is made of cotton.",
+              "No, I prefer the blue one.",
+              "Yes, I paid it this morning."
+            ],
+            "answers": ["Yes, I paid it this morning."],
+            "explanation": "A resposta confirma o pagamento e informa quando ele aconteceu.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "Have you paid the electricity bill yet? — Yes, I paid it this morning.",
+            "id": "u3-p1-A-2"
+          }
+        ],
+        "B": [
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "Excuse me, how much is this notebook?",
+            "options": [
+              "I go there twice a week.",
+              "It is four pounds.",
+              "It is next to the station."
+            ],
+            "answers": ["It is four pounds."],
+            "explanation": "How much pergunta o preço, não a localização ou a frequência.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "Excuse me, how much is this notebook? — It is four pounds.",
+            "id": "u3-p1-B-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "I am saving for a new bicycle.",
+            "options": [
+              "That sounds like a good plan.",
+              "Please turn left at the lights.",
+              "It closes at six."
+            ],
+            "answers": ["That sounds like a good plan."],
+            "explanation": "A pessoa conta um plano financeiro; a resposta adequada comenta esse plano.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "I am saving for a new bicycle. — That sounds like a good plan.",
+            "id": "u3-p1-B-2"
+          }
+        ],
+        "C": [
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "Can I borrow five pounds until Friday?",
+            "options": [
+              "It takes about an hour.",
+              "I have been there twice.",
+              "Of course. Here you are."
+            ],
+            "answers": ["Of course. Here you are."],
+            "explanation": "Borrow indica um pedido de empréstimo. A resposta aceita o pedido.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "Can I borrow five pounds until Friday? — Of course. Here you are.",
+            "id": "u3-p1-C-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "Would you like a receipt?",
+            "options": [
+              "Yes, it rained yesterday.",
+              "Yes, please. I need it for my records.",
+              "No, I live upstairs."
+            ],
+            "answers": ["Yes, please. I need it for my records."],
+            "explanation": "Receipt é o comprovante de compra. A resposta aceita o comprovante e explica a necessidade.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "Would you like a receipt? — Yes, please. I need it for my records.",
+            "id": "u3-p1-C-2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-2",
+      "title": "Parte II · Vocabulary",
+      "topic": "Vocabulário: Money",
+      "summary": "Use o contexto para identificar o significado. Na parte de completar, escreva a palavra ou expressão inteira, mantendo a letra inicial indicada.",
+      "formula": "contexto → significado → forma correta",
+      "examples": [
+        "Keep the receipt in case you need to return the coat.",
+        "Could I borrow your calculator until tomorrow?"
+      ],
+      "sourceParts": "Parte II • múltipla escolha • revisão curta, não é a prova integral",
+      "variations": {
+        "A": [
+          {
+            "type": "choice",
+            "prompt": "Keep the ___ in case you need to return the coat.",
+            "options": ["receipt", "salary", "coin"],
+            "answers": ["receipt"],
+            "explanation": "Neste contexto, “receipt” significa comprovante de compra. Keep the receipt in case you need to return the coat.",
+            "rule": "receipt: comprovante de compra. Observe a posição e o significado no contexto.",
+            "example": "The shop assistant printed my receipt after I paid.",
+            "id": "u3-p2-A-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "Could I ___ your calculator until tomorrow?",
+            "options": ["lend", "spend", "borrow"],
+            "answers": ["borrow"],
+            "explanation": "Neste contexto, “borrow” significa pegar emprestado. Could I borrow your calculator until tomorrow?",
+            "rule": "borrow: pegar emprestado. Observe a posição e o significado no contexto.",
+            "example": "I need to borrow some money from my sister and pay her back.",
+            "id": "u3-p2-A-2"
+          }
+        ],
+        "B": [
+          {
+            "type": "choice",
+            "prompt": "Could you ___ me ten pounds? I will return it tomorrow.",
+            "options": ["cost", "lend", "borrow"],
+            "answers": ["lend"],
+            "explanation": "Neste contexto, “lend” significa emprestar a alguém. Could you lend me ten pounds? I will return it tomorrow.",
+            "rule": "lend: emprestar a alguém. Observe a posição e o significado no contexto.",
+            "example": "Banks sometimes lend money to small businesses.",
+            "id": "u3-p2-B-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "I put aside twenty pounds every week to ___ for a trip.",
+            "options": ["save", "owe", "charge"],
+            "answers": ["save"],
+            "explanation": "Neste contexto, “save” significa guardar dinheiro. I put aside twenty pounds every week to save for a trip.",
+            "rule": "save: guardar dinheiro. Observe a posição e o significado no contexto.",
+            "example": "I want to save enough money to buy a laptop.",
+            "id": "u3-p2-B-2"
+          }
+        ],
+        "C": [
+          {
+            "type": "choice",
+            "prompt": "The flat is too expensive. We cannot ___ it.",
+            "options": ["earn", "lend", "afford"],
+            "answers": ["afford"],
+            "explanation": "Neste contexto, “afford” significa ter condições de pagar. The flat is too expensive. We cannot afford it.",
+            "rule": "afford: ter condições de pagar. Observe a posição e o significado no contexto.",
+            "example": "With my small salary, I cannot afford a new car.",
+            "id": "u3-p2-C-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "How much do you ___ each month in your new job?",
+            "options": ["pay", "earn", "cost"],
+            "answers": ["earn"],
+            "explanation": "Neste contexto, “earn” significa ganhar dinheiro pelo trabalho. How much do you earn each month in your new job?",
+            "rule": "earn: ganhar dinheiro pelo trabalho. Observe a posição e o significado no contexto.",
+            "example": "She works extra hours to earn more money.",
+            "id": "u3-p2-C-2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-3",
+      "title": "Parte III · Word completion",
+      "topic": "Vocabulário: Money",
+      "summary": "Use o contexto para identificar o significado. Na parte de completar, escreva a palavra ou expressão inteira, mantendo a letra inicial indicada.",
+      "formula": "contexto → significado → forma correta",
+      "examples": [
+        "Keep the receipt in case you need to return the coat.",
+        "Could I borrow your calculator until tomorrow?"
+      ],
+      "sourceParts": "Parte III • completar palavras • revisão curta, não é a prova integral",
+      "variations": {
+        "A": [
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"r\".\nThe shop assistant printed my ___ after I paid.\nr______",
+            "answers": ["receipt"],
+            "explanation": "A resposta é “receipt” (comprovante de compra). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "receipt: comprovante de compra. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "Keep the receipt in case you need to return the coat.",
+            "id": "u3-p3-A-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"b\".\nI need to ___ some money from my sister and pay her back.\nb_____",
+            "answers": ["borrow"],
+            "explanation": "A resposta é “borrow” (pegar emprestado). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "borrow: pegar emprestado. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "Could I borrow your calculator until tomorrow?",
+            "id": "u3-p3-A-2"
+          }
+        ],
+        "B": [
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"l\".\nBanks sometimes ___ money to small businesses.\nl___",
+            "answers": ["lend"],
+            "explanation": "A resposta é “lend” (emprestar a alguém). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "lend: emprestar a alguém. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "Could you lend me ten pounds? I will return it tomorrow.",
+            "id": "u3-p3-B-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"s\".\nI want to ___ enough money to buy a laptop.\ns___",
+            "answers": ["save"],
+            "explanation": "A resposta é “save” (guardar dinheiro). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "save: guardar dinheiro. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "I put aside twenty pounds every week to save for a trip.",
+            "id": "u3-p3-B-2"
+          }
+        ],
+        "C": [
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"a\".\nWith my small salary, I cannot ___ a new car.\na_____",
+            "answers": ["afford"],
+            "explanation": "A resposta é “afford” (ter condições de pagar). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "afford: ter condições de pagar. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "The flat is too expensive. We cannot afford it.",
+            "id": "u3-p3-C-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"e\".\nShe works extra hours to ___ more money.\ne___",
+            "answers": ["earn"],
+            "explanation": "A resposta é “earn” (ganhar dinheiro pelo trabalho). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "earn: ganhar dinheiro pelo trabalho. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "How much do you earn each month in your new job?",
+            "id": "u3-p3-C-2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-4",
+      "title": "Parte IV · Grammar",
+      "topic": "Present perfect, past simple, already e yet",
+      "summary": "Use o present perfect para experiências ou resultados ligados ao presente, sem um momento passado terminado. Com yesterday, last week ou uma data concluída, use o past simple. Already normalmente vem antes do particípio; yet aparece no fim de perguntas e negativas. Referência: Grammar Focus, unidade 3, página 148 da apostila.",
+      "formula": "have/has + particípio • past simple + tempo terminado",
+      "examples": [
+        "I have already paid the bill.",
+        "We bought the tickets yesterday."
+      ],
+      "sourceParts": "Parte IV • gramática em contexto • revisão curta, não é a prova integral",
+      "variations": {
+        "A": [
+          {
+            "type": "choice",
+            "prompt": "Mia ___ the rent yesterday, so there is nothing left to pay.",
+            "options": ["paid", "has paid", "have paid"],
+            "answers": ["paid"],
+            "explanation": "Yesterday é um período passado terminado; por isso usamos o past simple.",
+            "rule": "past simple + yesterday",
+            "example": "I paid the bill yesterday.",
+            "id": "u3-p4-A-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "I cannot find my wallet. I think I ___ it.",
+            "options": ["lose", "am losing", "have lost"],
+            "answers": ["have lost"],
+            "explanation": "A perda tem resultado no presente e não há momento passado definido.",
+            "rule": "have/has + particípio",
+            "example": "She has lost her keys.",
+            "id": "u3-p4-A-2"
+          }
+        ],
+        "B": [
+          {
+            "type": "choice",
+            "prompt": "We have ___ bought the tickets, so we do not need to buy them now.",
+            "options": ["ago", "already", "yet"],
+            "answers": ["already"],
+            "explanation": "Already indica que a ação ocorreu antes de agora; yet não ocupa essa posição afirmativa.",
+            "rule": "have/has + already + particípio",
+            "example": "They have already paid.",
+            "id": "u3-p4-B-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "Has Ben paid you back ___?",
+            "options": ["yet", "already ago", "last"],
+            "answers": ["yet"],
+            "explanation": "Yet é usado no fim de perguntas sobre algo esperado até agora.",
+            "rule": "Have/Has + sujeito + particípio + yet?",
+            "example": "Have you finished yet?",
+            "id": "u3-p4-B-2"
+          }
+        ],
+        "C": [
+          {
+            "type": "choice",
+            "prompt": "On our holiday in 2021, we ___ far too much on souvenirs.",
+            "options": ["have spent", "spend", "spent"],
+            "answers": ["spent"],
+            "explanation": "A viagem de 2021 terminou; o verbo fica no past simple.",
+            "rule": "spend → spent",
+            "example": "We spent ten pounds yesterday.",
+            "id": "u3-p4-C-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "This is my first online purchase. I ___ anything online before.",
+            "options": ["did not bought", "have never bought", "never buy"],
+            "answers": ["have never bought"],
+            "explanation": "A frase descreve a experiência de vida até agora. Depois de have usamos bought.",
+            "rule": "have/has + never + particípio",
+            "example": "He has never sold anything online.",
+            "id": "u3-p4-C-2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-5",
+      "title": "Parte V · Sentence transformation",
+      "topic": "Present perfect, past simple, already e yet",
+      "summary": "Use o present perfect para experiências ou resultados ligados ao presente, sem um momento passado terminado. Com yesterday, last week ou uma data concluída, use o past simple. Already normalmente vem antes do particípio; yet aparece no fim de perguntas e negativas. Referência: Grammar Focus, unidade 3, página 148 da apostila.",
+      "formula": "have/has + particípio • past simple + tempo terminado",
+      "examples": [
+        "I have already paid the bill.",
+        "We bought the tickets yesterday."
+      ],
+      "sourceParts": "Parte V • transformação, até 3 palavras • revisão curta, não é a prova integral",
+      "variations": {
+        "A": [
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words. Use the word JUST without changing it.\nI paid the invoice a moment ago. It is paid now.\nI have ___ the invoice.",
+            "answers": ["just paid"],
+            "explanation": "Just com present perfect mostra uma ação muito recente.",
+            "rule": "have/has + just + particípio",
+            "example": "She has just arrived.",
+            "maxWords": 3,
+            "requiredWord": "just",
+            "id": "u3-p5-A-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words.\nThis is my first visit to this bank.\nI have ___ this bank before.",
+            "answers": [
+              "never visited",
+              "never been to",
+              "not visited",
+              "not been to"
+            ],
+            "explanation": "Uma primeira visita significa não ter visitado antes.",
+            "rule": "have/has + never + particípio",
+            "example": "I have never tried this app.",
+            "maxWords": 3,
+            "id": "u3-p5-A-2"
+          }
+        ],
+        "B": [
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words. Use the word ALREADY without changing it.\nAnna bought the shoes earlier than expected.\nAnna has ___ the shoes.",
+            "answers": ["already bought"],
+            "explanation": "Already indica que a compra ocorreu antes do momento esperado.",
+            "rule": "have/has + already + particípio",
+            "example": "He has already booked it.",
+            "maxWords": 3,
+            "requiredWord": "already",
+            "id": "u3-p5-B-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words. Use the word YET without changing it.\nThe payment is still not complete.\nI have not completed the payment ___.",
+            "answers": ["yet"],
+            "explanation": "Yet no fim da negativa significa ainda.",
+            "rule": "have/has + not + particípio + yet",
+            "example": "We have not paid yet.",
+            "maxWords": 3,
+            "requiredWord": "yet",
+            "id": "u3-p5-B-2"
+          }
+        ],
+        "C": [
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words. Use the word EVER without changing it.\nHave you bought anything online at any time in your life?\nHave you ___ anything online?",
+            "answers": ["ever bought"],
+            "explanation": "Ever expressa em algum momento da vida numa pergunta sobre experiência.",
+            "rule": "Have/Has + sujeito + ever + particípio?",
+            "example": "Have you ever bought a bike?",
+            "maxWords": 3,
+            "requiredWord": "ever",
+            "id": "u3-p5-C-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words.\nWe have not bought a house at any time in our lives.\nWe have ___ a house.",
+            "answers": ["never bought", "not ever bought"],
+            "explanation": "Never significa nunca e preserva a ausência dessa experiência.",
+            "rule": "have/has + never + particípio",
+            "example": "I have never owned a car.",
+            "maxWords": 3,
+            "id": "u3-p5-C-2"
+          }
+        ]
+      }
+    }
+  ]
+}

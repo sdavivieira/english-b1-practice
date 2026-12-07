@@ -1,0 +1,436 @@
+{
+  "id": "unit-4",
+  "title": "Unidade 4 · Social Life",
+  "description": "Revisão curta de Social Life. 5 partes, 3 variações e 2 questões por sessão. Exercícios inéditos baseados nos conteúdos da unidade.",
+  "sections": [
+    {
+      "id": "part-1",
+      "title": "Parte I · Listening",
+      "topic": "Compreensão e respostas em situações do dia a dia",
+      "summary": "Ouça a fala em inglês e escolha a resposta mais adequada. Identifique a intenção: convite, pedido, pergunta ou comentário. A voz é sintética, gerada pelo navegador.",
+      "formula": "intenção + contexto → resposta adequada",
+      "examples": [
+        "Would you like to come to dinner on Saturday?",
+        "Thanks, I would love to."
+      ],
+      "sourceParts": "Parte I • resposta a falas • revisão curta, não é a prova integral",
+      "variations": {
+        "A": [
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "Would you like to come to dinner on Saturday?",
+            "options": [
+              "Thanks, I would love to.",
+              "It is made of wool.",
+              "I bought two yesterday."
+            ],
+            "answers": ["Thanks, I would love to."],
+            "explanation": "O convite com would you like aceita uma resposta como I would love to.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "Would you like to come to dinner on Saturday? — Thanks, I would love to.",
+            "id": "u4-p1-A-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "What are you doing on Friday evening?",
+            "options": [
+              "It costs fifteen pounds.",
+              "I prefer the larger size.",
+              "I am meeting some friends."
+            ],
+            "answers": ["I am meeting some friends."],
+            "explanation": "A pergunta é sobre um plano para sexta-feira; a resposta apresenta uma combinação.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "What are you doing on Friday evening? — I am meeting some friends.",
+            "id": "u4-p1-A-2"
+          }
+        ],
+        "B": [
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "Shall we meet outside the cinema?",
+            "options": [
+              "No, I have lost my keys.",
+              "Yes, that is a good place.",
+              "I work as a nurse."
+            ],
+            "answers": ["Yes, that is a good place."],
+            "explanation": "Shall we propõe um encontro; a resposta concorda com o local.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "Shall we meet outside the cinema? — Yes, that is a good place.",
+            "id": "u4-p1-B-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "I am sorry, but I cannot come to your party.",
+            "options": [
+              "Never mind. Perhaps next time.",
+              "They are on the second floor.",
+              "I will take a medium."
+            ],
+            "answers": ["Never mind. Perhaps next time."],
+            "explanation": "A pessoa recusa um convite; a resposta acolhe a recusa.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "I am sorry, but I cannot come to your party. — Never mind. Perhaps next time.",
+            "id": "u4-p1-B-2"
+          }
+        ],
+        "C": [
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "Does this jacket come in a larger size?",
+            "options": [
+              "It opens at nine tomorrow.",
+              "I am going to the theatre.",
+              "Yes, let me get one for you."
+            ],
+            "answers": ["Yes, let me get one for you."],
+            "explanation": "A pergunta é sobre outro tamanho; a resposta oferece procurá-lo.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "Does this jacket come in a larger size? — Yes, let me get one for you.",
+            "id": "u4-p1-C-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "Could we change our meeting to half past six?",
+            "options": [
+              "I have never bought one.",
+              "Sure, that time is fine for me.",
+              "No, the sleeves are too short."
+            ],
+            "answers": ["Sure, that time is fine for me."],
+            "explanation": "O pedido altera o horário; a resposta confirma disponibilidade.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "Could we change our meeting to half past six? — Sure, that time is fine for me.",
+            "id": "u4-p1-C-2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-2",
+      "title": "Parte II · Vocabulary",
+      "topic": "Vocabulário: Social Life",
+      "summary": "Use o contexto para identificar o significado. Na parte de completar, escreva a palavra ou expressão inteira, mantendo a letra inicial indicada.",
+      "formula": "contexto → significado → forma correta",
+      "examples": [
+        "It is cold outside. Take a warm jacket.",
+        "She wrapped a woollen scarf around her neck."
+      ],
+      "sourceParts": "Parte II • múltipla escolha • revisão curta, não é a prova integral",
+      "variations": {
+        "A": [
+          {
+            "type": "choice",
+            "prompt": "It is cold outside. Take a warm ___.",
+            "options": ["jacket", "belt", "ring"],
+            "answers": ["jacket"],
+            "explanation": "Neste contexto, “jacket” significa jaqueta ou casaco curto. It is cold outside. Take a warm jacket.",
+            "rule": "jacket: jaqueta ou casaco curto. Observe a posição e o significado no contexto.",
+            "example": "He wore a leather jacket over his shirt.",
+            "id": "u4-p2-A-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "She wrapped a woollen ___ around her neck.",
+            "options": ["sock", "glove", "scarf"],
+            "answers": ["scarf"],
+            "explanation": "Neste contexto, “scarf” significa cachecol. She wrapped a woollen scarf around her neck.",
+            "rule": "scarf: cachecol. Observe a posição e o significado no contexto.",
+            "example": "My neck was cold, so I put on a scarf.",
+            "id": "u4-p2-A-2"
+          }
+        ],
+        "B": [
+          {
+            "type": "choice",
+            "prompt": "The path is muddy. Wear waterproof ___.",
+            "options": ["gloves", "boots", "shorts"],
+            "answers": ["boots"],
+            "explanation": "Neste contexto, “boots” significa botas. The path is muddy. Wear waterproof boots.",
+            "rule": "boots: botas. Observe a posição e o significado no contexto.",
+            "example": "My walking boots keep my feet dry.",
+            "id": "u4-p2-B-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "We went to an art ___ to see the paintings.",
+            "options": ["gallery", "chemist", "stadium"],
+            "answers": ["gallery"],
+            "explanation": "Neste contexto, “gallery” significa galeria de arte. We went to an art gallery to see the paintings.",
+            "rule": "gallery: galeria de arte. Observe a posição e o significado no contexto.",
+            "example": "The new gallery has photographs and sculptures on display.",
+            "id": "u4-p2-B-2"
+          }
+        ],
+        "C": [
+          {
+            "type": "choice",
+            "prompt": "The actors performed a play at the ___.",
+            "options": ["bank", "airport", "theatre"],
+            "answers": ["theatre"],
+            "explanation": "Neste contexto, “theatre” significa teatro. The actors performed a play at the theatre.",
+            "rule": "theatre: teatro. Observe a posição e o significado no contexto.",
+            "example": "We watched a live comedy on the stage of the theatre.",
+            "id": "u4-p2-C-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "We saw ancient tools in the history ___.",
+            "options": ["garage", "museum", "café"],
+            "answers": ["museum"],
+            "explanation": "Neste contexto, “museum” significa museu. We saw ancient tools in the history museum.",
+            "rule": "museum: museu. Observe a posição e o significado no contexto.",
+            "example": "The science museum displays old inventions.",
+            "id": "u4-p2-C-2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-3",
+      "title": "Parte III · Word completion",
+      "topic": "Vocabulário: Social Life",
+      "summary": "Use o contexto para identificar o significado. Na parte de completar, escreva a palavra ou expressão inteira, mantendo a letra inicial indicada.",
+      "formula": "contexto → significado → forma correta",
+      "examples": [
+        "It is cold outside. Take a warm jacket.",
+        "She wrapped a woollen scarf around her neck."
+      ],
+      "sourceParts": "Parte III • completar palavras • revisão curta, não é a prova integral",
+      "variations": {
+        "A": [
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"j\".\nHe wore a leather ___ over his shirt.\nj_____",
+            "answers": ["jacket"],
+            "explanation": "A resposta é “jacket” (jaqueta ou casaco curto). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "jacket: jaqueta ou casaco curto. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "It is cold outside. Take a warm jacket.",
+            "id": "u4-p3-A-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"s\".\nMy neck was cold, so I put on a ___.\ns____",
+            "answers": ["scarf"],
+            "explanation": "A resposta é “scarf” (cachecol). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "scarf: cachecol. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "She wrapped a woollen scarf around her neck.",
+            "id": "u4-p3-A-2"
+          }
+        ],
+        "B": [
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"b\".\nMy walking ___ keep my feet dry.\nb____",
+            "answers": ["boots"],
+            "explanation": "A resposta é “boots” (botas). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "boots: botas. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "The path is muddy. Wear waterproof boots.",
+            "id": "u4-p3-B-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"g\".\nThe new ___ has photographs and sculptures on display.\ng______",
+            "answers": ["gallery"],
+            "explanation": "A resposta é “gallery” (galeria de arte). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "gallery: galeria de arte. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "We went to an art gallery to see the paintings.",
+            "id": "u4-p3-B-2"
+          }
+        ],
+        "C": [
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"t\".\nWe watched a live comedy on the stage of the ___.\nt______",
+            "answers": ["theatre", "theater"],
+            "explanation": "Theatre é a grafia britânica; theater é a grafia americana. Ambas nomeiam o local com palco onde assistimos a peças e são aceitas aqui.",
+            "rule": "theatre: teatro. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "The actors performed a play at the theatre.",
+            "id": "u4-p3-C-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"m\".\nThe science ___ displays old inventions.\nm_____",
+            "answers": ["museum"],
+            "explanation": "A resposta é “museum” (museu). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "museum: museu. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "We saw ancient tools in the history museum.",
+            "id": "u4-p3-C-2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-4",
+      "title": "Parte IV · Grammar",
+      "topic": "Planos, combinações e decisões futuras",
+      "summary": "O present continuous pode indicar uma combinação marcada. Be going to expressa intenção ou previsão baseada em evidências. Will é comum em decisões no momento, ofertas e previsões; shall I/we pode apresentar uma oferta ou sugestão. Referência: Grammar Focus, unidade 4, página 150 da apostila.",
+      "formula": "am/is/are + -ing • be going to + verbo • will + verbo",
+      "examples": [
+        "We are meeting Jo at six.",
+        "I will carry that bag for you."
+      ],
+      "sourceParts": "Parte IV • gramática em contexto • revisão curta, não é a prova integral",
+      "variations": {
+        "A": [
+          {
+            "type": "choice",
+            "prompt": "I have booked a table. We ___ dinner with Lara at seven tomorrow.",
+            "options": ["are having", "had", "have had"],
+            "answers": ["are having"],
+            "explanation": "Uma reserva e um horário indicam uma combinação futura.",
+            "rule": "present continuous para combinação",
+            "example": "We are meeting at seven.",
+            "id": "u4-p4-A-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "Look at those black clouds! It ___ soon.",
+            "options": ["rained", "has rained", "is going to rain"],
+            "answers": ["is going to rain"],
+            "explanation": "A previsão se apoia em evidência visível agora.",
+            "rule": "be going to + verbo",
+            "example": "It is going to snow.",
+            "id": "u4-p4-A-2"
+          }
+        ],
+        "B": [
+          {
+            "type": "choice",
+            "prompt": "The phone is ringing. I ___ it!",
+            "options": ["have answered", "will answer", "answered"],
+            "answers": ["will answer"],
+            "explanation": "A decisão é tomada no momento da fala.",
+            "rule": "will + verbo para decisão imediata",
+            "example": "I will open the door.",
+            "id": "u4-p4-B-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "___ we invite Sam to lunch?",
+            "options": ["Shall", "Are", "Does"],
+            "answers": ["Shall"],
+            "explanation": "Shall we + verbo introduz uma sugestão para o grupo.",
+            "rule": "Shall we + verbo?",
+            "example": "Shall we go out?",
+            "id": "u4-p4-B-2"
+          }
+        ],
+        "C": [
+          {
+            "type": "choice",
+            "prompt": "We have decided on our plan: we ___ a picnic next Sunday.",
+            "options": ["had", "have had", "are going to have"],
+            "answers": ["are going to have"],
+            "explanation": "Be going to expressa uma intenção já decidida.",
+            "rule": "be going to + verbo",
+            "example": "We are going to visit friends.",
+            "id": "u4-p4-C-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "This bag looks heavy. I ___ it for you.",
+            "options": ["have carried", "will carry", "carried"],
+            "answers": ["will carry"],
+            "explanation": "Will pode oferecer ajuda no momento.",
+            "rule": "will + verbo para oferta",
+            "example": "I will help you.",
+            "id": "u4-p4-C-2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-5",
+      "title": "Parte V · Sentence transformation",
+      "topic": "Planos, combinações e decisões futuras",
+      "summary": "O present continuous pode indicar uma combinação marcada. Be going to expressa intenção ou previsão baseada em evidências. Will é comum em decisões no momento, ofertas e previsões; shall I/we pode apresentar uma oferta ou sugestão. Referência: Grammar Focus, unidade 4, página 150 da apostila.",
+      "formula": "am/is/are + -ing • be going to + verbo • will + verbo",
+      "examples": [
+        "We are meeting Jo at six.",
+        "I will carry that bag for you."
+      ],
+      "sourceParts": "Parte V • transformação, até 3 palavras • revisão curta, não é a prova integral",
+      "variations": {
+        "A": [
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words. Use the word SHALL without changing it.\nLet us go to the cinema tonight.\n___ go to the cinema tonight?",
+            "answers": ["Shall we"],
+            "explanation": "Shall we faz uma sugestão que inclui quem fala.",
+            "rule": "Shall we + verbo?",
+            "example": "Shall we have dinner?",
+            "maxWords": 3,
+            "requiredWord": "shall",
+            "id": "u4-p5-A-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words. Use the word MEETING without changing it.\nI have arranged to meet Nina tomorrow.\nI ___ Nina tomorrow.",
+            "answers": ["am meeting"],
+            "explanation": "Uma combinação marcada pode ser expressa pelo present continuous.",
+            "rule": "am/is/are + -ing",
+            "example": "She is meeting us tonight.",
+            "maxWords": 3,
+            "requiredWord": "meeting",
+            "id": "u4-p5-A-2"
+          }
+        ],
+        "B": [
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words. Use the word GOING without changing it.\nI have decided to buy a new coat.\nI am ___ a new coat.",
+            "answers": ["going to buy"],
+            "explanation": "Going to indica uma intenção decidida.",
+            "rule": "be going to + verbo",
+            "example": "He is going to buy boots.",
+            "maxWords": 3,
+            "requiredWord": "going",
+            "id": "u4-p5-B-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words. Use the word LIKE without changing it.\nDo you want to join us for lunch?\nWould you ___ us for lunch?",
+            "answers": ["like to join"],
+            "explanation": "Would you like to é uma forma educada de convidar.",
+            "rule": "would like + to-infinitive",
+            "example": "Would you like to come?",
+            "maxWords": 3,
+            "requiredWord": "like",
+            "id": "u4-p5-B-2"
+          }
+        ],
+        "C": [
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words.\nI promise not to tell anyone.\nI ___ anyone.",
+            "answers": ["will not tell", "won't tell"],
+            "explanation": "Will not pode expressar uma promessa negativa.",
+            "rule": "will not + verbo",
+            "example": "I will not be late.",
+            "maxWords": 3,
+            "id": "u4-p5-C-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words. Use the word SHALL without changing it.\nCan I help you with that box?\n___ you with that box?",
+            "answers": ["Shall I help"],
+            "explanation": "Shall I faz uma oferta de ajuda.",
+            "rule": "Shall I + verbo?",
+            "example": "Shall I carry this?",
+            "maxWords": 3,
+            "requiredWord": "shall",
+            "id": "u4-p5-C-2"
+          }
+        ]
+      }
+    }
+  ]
+}

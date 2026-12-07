@@ -1,0 +1,433 @@
+{
+  "id": "unit-7",
+  "title": "Unidade 7 · Changes",
+  "description": "Revisão curta de Changes. 5 partes, 3 variações e 2 questões por sessão. Exercícios inéditos baseados nos conteúdos da unidade.",
+  "sections": [
+    {
+      "id": "part-1",
+      "title": "Parte I · Listening",
+      "topic": "Compreensão e respostas em situações do dia a dia",
+      "summary": "Ouça a fala em inglês e escolha a resposta mais adequada. Identifique a intenção: convite, pedido, pergunta ou comentário. A voz é sintética, gerada pelo navegador.",
+      "formula": "intenção + contexto → resposta adequada",
+      "examples": [
+        "How is your new flat compared with the old one?",
+        "It is much brighter and quieter."
+      ],
+      "sourceParts": "Parte I • resposta a falas • revisão curta, não é a prova integral",
+      "variations": {
+        "A": [
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "How is your new flat compared with the old one?",
+            "options": [
+              "It is much brighter and quieter.",
+              "I start work at nine.",
+              "I prefer coffee without sugar."
+            ],
+            "answers": ["It is much brighter and quieter."],
+            "explanation": "Compared with pede uma comparação entre os imóveis.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "How is your new flat compared with the old one? — It is much brighter and quieter.",
+            "id": "u7-p1-A-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "Did you use to walk to school?",
+            "options": [
+              "Yes, I am walking tomorrow.",
+              "No, it is quite expensive.",
+              "Yes, every morning when I was little."
+            ],
+            "answers": ["Yes, every morning when I was little."],
+            "explanation": "Did you use to pergunta sobre um hábito do passado.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "Did you use to walk to school? — Yes, every morning when I was little.",
+            "id": "u7-p1-A-2"
+          }
+        ],
+        "B": [
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "I have started swimming twice a week.",
+            "options": [
+              "You can borrow my dictionary.",
+              "Great! How are you finding it?",
+              "It is the oldest building here."
+            ],
+            "answers": ["Great! How are you finding it?"],
+            "explanation": "A resposta demonstra interesse pelo novo hábito.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "I have started swimming twice a week. — Great! How are you finding it?",
+            "id": "u7-p1-B-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "Which is the quickest way to the station?",
+            "options": [
+              "The underground is faster than the bus.",
+              "It was built in 1995.",
+              "I used to wear glasses."
+            ],
+            "answers": ["The underground is faster than the bus."],
+            "explanation": "A pergunta é sobre rapidez de transporte; a resposta compara as opções.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "Which is the quickest way to the station? — The underground is faster than the bus.",
+            "id": "u7-p1-B-2"
+          }
+        ],
+        "C": [
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "You look much healthier these days.",
+            "options": [
+              "It is twenty pounds altogether.",
+              "I am sorry, the shop is closed.",
+              "Thanks. I have been exercising more."
+            ],
+            "answers": ["Thanks. I have been exercising more."],
+            "explanation": "A resposta agradece o comentário e explica a mudança.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "You look much healthier these days. — Thanks. I have been exercising more.",
+            "id": "u7-p1-C-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "Has your town changed much?",
+            "options": [
+              "Yes, you should take an umbrella.",
+              "Yes, it has more parks now.",
+              "No, I am not hungry."
+            ],
+            "answers": ["Yes, it has more parks now."],
+            "explanation": "A pergunta trata de mudanças na cidade; a resposta apresenta uma mudança concreta.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "Has your town changed much? — Yes, it has more parks now.",
+            "id": "u7-p1-C-2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-2",
+      "title": "Parte II · Vocabulary",
+      "topic": "Vocabulário: Changes",
+      "summary": "Use o contexto para identificar o significado. Na parte de completar, escreva a palavra ou expressão inteira, mantendo a letra inicial indicada.",
+      "formula": "contexto → significado → forma correta",
+      "examples": [
+        "She runs regularly to keep fit.",
+        "Fruit and vegetables are part of a healthy diet."
+      ],
+      "sourceParts": "Parte II • múltipla escolha • revisão curta, não é a prova integral",
+      "variations": {
+        "A": [
+          {
+            "type": "choice",
+            "prompt": "She runs regularly to keep ___.",
+            "options": ["fit", "ill", "asleep"],
+            "answers": ["fit"],
+            "explanation": "Neste contexto, “fit” significa em boa forma física. She runs regularly to keep fit.",
+            "rule": "fit: em boa forma física. Observe a posição e o significado no contexto.",
+            "example": "Regular exercise helps you stay fit.",
+            "id": "u7-p2-A-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "Fruit and vegetables are part of a ___ diet.",
+            "options": ["painful", "lazy", "healthy"],
+            "answers": ["healthy"],
+            "explanation": "Neste contexto, “healthy” significa saudável. Fruit and vegetables are part of a healthy diet.",
+            "rule": "healthy: saudável. Observe a posição e o significado no contexto.",
+            "example": "Walking every day is a healthy habit.",
+            "id": "u7-p2-A-2"
+          }
+        ],
+        "B": [
+          {
+            "type": "choice",
+            "prompt": "I was ill yesterday, but I feel ___ today.",
+            "options": ["health", "better", "best"],
+            "answers": ["better"],
+            "explanation": "Neste contexto, “better” significa melhor, especialmente em get/feel better. I was ill yesterday, but I feel better today.",
+            "rule": "better: melhor, especialmente em get/feel better. Observe a posição e o significado no contexto.",
+            "example": "After some rest, his cold got better.",
+            "id": "u7-p2-B-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "We took the wrong path and got ___.",
+            "options": ["lost", "married", "ready"],
+            "answers": ["lost"],
+            "explanation": "Neste contexto, “lost” significa perdido. We took the wrong path and got lost.",
+            "rule": "lost: perdido. Observe a posição e o significado no contexto.",
+            "example": "Without a map, I easily get lost.",
+            "id": "u7-p2-B-2"
+          }
+        ],
+        "C": [
+          {
+            "type": "choice",
+            "prompt": "We need to get ___ before the taxi arrives.",
+            "options": ["ill", "lost", "ready"],
+            "answers": ["ready"],
+            "explanation": "Neste contexto, “ready” significa pronto. We need to get ready before the taxi arrives.",
+            "rule": "ready: pronto. Observe a posição e o significado no contexto.",
+            "example": "Get ready quickly; the bus is here.",
+            "id": "u7-p2-C-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "He wants to lose ___ by exercising and eating well.",
+            "options": ["age", "weight", "height"],
+            "answers": ["weight"],
+            "explanation": "Neste contexto, “weight” significa peso. He wants to lose weight by exercising and eating well.",
+            "rule": "weight: peso. Observe a posição e o significado no contexto.",
+            "example": "She checks her weight on the bathroom scales.",
+            "id": "u7-p2-C-2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-3",
+      "title": "Parte III · Word completion",
+      "topic": "Vocabulário: Changes",
+      "summary": "Use o contexto para identificar o significado. Na parte de completar, escreva a palavra ou expressão inteira, mantendo a letra inicial indicada.",
+      "formula": "contexto → significado → forma correta",
+      "examples": [
+        "She runs regularly to keep fit.",
+        "Fruit and vegetables are part of a healthy diet."
+      ],
+      "sourceParts": "Parte III • completar palavras • revisão curta, não é a prova integral",
+      "variations": {
+        "A": [
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"f\".\nRegular exercise helps you stay ___.\nf__",
+            "answers": ["fit"],
+            "explanation": "A resposta é “fit” (em boa forma física). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "fit: em boa forma física. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "She runs regularly to keep fit.",
+            "id": "u7-p3-A-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"h\".\nWalking every day is a ___ habit.\nh______",
+            "answers": ["healthy"],
+            "explanation": "A resposta é “healthy” (saudável). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "healthy: saudável. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "Fruit and vegetables are part of a healthy diet.",
+            "id": "u7-p3-A-2"
+          }
+        ],
+        "B": [
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"b\".\nAfter some rest, his cold got ___.\nb_____",
+            "answers": ["better"],
+            "explanation": "A resposta é “better” (melhor, especialmente em get/feel better). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "better: melhor, especialmente em get/feel better. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "I was ill yesterday, but I feel better today.",
+            "id": "u7-p3-B-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"l\".\nWithout a map, I easily get ___.\nl___",
+            "answers": ["lost"],
+            "explanation": "A resposta é “lost” (perdido). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "lost: perdido. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "We took the wrong path and got lost.",
+            "id": "u7-p3-B-2"
+          }
+        ],
+        "C": [
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"r\".\nGet ___ quickly; the bus is here.\nr____",
+            "answers": ["ready"],
+            "explanation": "A resposta é “ready” (pronto). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "ready: pronto. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "We need to get ready before the taxi arrives.",
+            "id": "u7-p3-C-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"w\".\nShe checks her ___ on the bathroom scales.\nw_____",
+            "answers": ["weight"],
+            "explanation": "A resposta é “weight” (peso). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "weight: peso. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "He wants to lose weight by exercising and eating well.",
+            "id": "u7-p3-C-2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-4",
+      "title": "Parte IV · Grammar",
+      "topic": "Comparativos, superlativos e used to",
+      "summary": "Compare duas coisas com comparative + than. Use the + superlative para destacar uma coisa em um grupo. Used to descreve hábitos ou estados passados que não são mais verdadeiros; depois de did not, use use to. Referência: Grammar Focus, unidade 7, página 156 da apostila.",
+      "formula": "comparativo + than • the + superlativo • used to + verbo",
+      "examples": [
+        "This route is safer than the old one.",
+        "I used to live near the sea."
+      ],
+      "sourceParts": "Parte IV • gramática em contexto • revisão curta, não é a prova integral",
+      "variations": {
+        "A": [
+          {
+            "type": "choice",
+            "prompt": "This bag is ___ than that one; it weighs only one kilo.",
+            "options": ["lighter", "lightest", "light"],
+            "answers": ["lighter"],
+            "explanation": "Than indica comparação entre duas coisas: lighter.",
+            "rule": "adjetivo curto + -er + than",
+            "example": "My coat is lighter than yours.",
+            "id": "u7-p4-A-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "Of all the runners in the team, Eva is ___.",
+            "options": ["faster", "fast", "the fastest"],
+            "answers": ["the fastest"],
+            "explanation": "Of all define o grupo; usamos superlativo com the.",
+            "rule": "the + adjetivo curto + -est",
+            "example": "He is the tallest in the class.",
+            "id": "u7-p4-A-2"
+          }
+        ],
+        "B": [
+          {
+            "type": "choice",
+            "prompt": "The new gym is ___ expensive than the old one.",
+            "options": ["much more than", "more", "most"],
+            "answers": ["more"],
+            "explanation": "Expensive é um adjetivo longo: more expensive than.",
+            "rule": "more + adjetivo + than",
+            "example": "This bike is more expensive than mine.",
+            "id": "u7-p4-B-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "I ___ live in a village, but now I live in a city.",
+            "options": ["used to", "use to", "am used"],
+            "answers": ["used to"],
+            "explanation": "Used to descreve um estado passado que mudou.",
+            "rule": "used to + verbo",
+            "example": "She used to work here.",
+            "id": "u7-p4-B-2"
+          }
+        ],
+        "C": [
+          {
+            "type": "choice",
+            "prompt": "We did not ___ have a car when I was a child.",
+            "options": ["used to", "using to", "use to"],
+            "answers": ["use to"],
+            "explanation": "Did já marca o passado; depois dele usamos use, sem d.",
+            "rule": "did not + use to + verbo",
+            "example": "I did not use to drink tea.",
+            "id": "u7-p4-C-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "My test result is ___ than last time: 90 instead of 70.",
+            "options": ["good", "better", "best"],
+            "answers": ["better"],
+            "explanation": "O comparativo irregular de good é better.",
+            "rule": "good → better → the best",
+            "example": "This method is better than that one.",
+            "id": "u7-p4-C-2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-5",
+      "title": "Parte V · Sentence transformation",
+      "topic": "Comparativos, superlativos e used to",
+      "summary": "Compare duas coisas com comparative + than. Use the + superlative para destacar uma coisa em um grupo. Used to descreve hábitos ou estados passados que não são mais verdadeiros; depois de did not, use use to. Referência: Grammar Focus, unidade 7, página 156 da apostila.",
+      "formula": "comparativo + than • the + superlativo • used to + verbo",
+      "examples": [
+        "This route is safer than the old one.",
+        "I used to live near the sea."
+      ],
+      "sourceParts": "Parte V • transformação, até 3 palavras • revisão curta, não é a prova integral",
+      "variations": {
+        "A": [
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words.\nThe blue bike is cheaper than the red bike.\nThe red bike is ___ than the blue bike.",
+            "answers": ["more expensive"],
+            "explanation": "Inverter cheaper exige more expensive para preservar o sentido.",
+            "rule": "more + adjetivo longo + than",
+            "example": "This ticket is more expensive.",
+            "maxWords": 3,
+            "id": "u7-p5-A-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words. Use the word USED without changing it.\nI lived in Bristol before, but I do not now.\nI ___ in Bristol.",
+            "answers": ["used to live"],
+            "explanation": "Used to expressa um estado passado que deixou de ser verdadeiro.",
+            "rule": "used to + verbo",
+            "example": "I used to live abroad.",
+            "maxWords": 3,
+            "requiredWord": "used",
+            "id": "u7-p5-A-2"
+          }
+        ],
+        "B": [
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words.\nNo one in our class is taller than Max.\nMax is ___ in our class.",
+            "answers": ["the tallest"],
+            "explanation": "O mais alto do grupo usa superlativo.",
+            "rule": "the + superlativo",
+            "example": "Anna is the youngest here.",
+            "maxWords": 3,
+            "id": "u7-p5-B-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words. Use the word USE without changing it.\nIn the past, I did not like spinach.\nI did not ___ spinach.",
+            "answers": ["use to like"],
+            "explanation": "Depois de did not usamos use to + verbo.",
+            "rule": "did not use to + verbo",
+            "example": "He did not use to swim.",
+            "maxWords": 3,
+            "requiredWord": "use",
+            "id": "u7-p5-B-2"
+          }
+        ],
+        "C": [
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words.\nMy old phone was slower than this one.\nThis phone is ___ my old one.",
+            "answers": ["faster than"],
+            "explanation": "A comparação invertida usa faster than.",
+            "rule": "comparativo + than",
+            "example": "This train is faster than the bus.",
+            "maxWords": 3,
+            "id": "u7-p5-C-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words.\nIs this hotel better than every other hotel in town?\nIs this ___ hotel in town?",
+            "answers": ["the best"],
+            "explanation": "Better vira the best ao comparar com todos os demais.",
+            "rule": "good → better → the best",
+            "example": "It is the best café in town.",
+            "maxWords": 3,
+            "id": "u7-p5-C-2"
+          }
+        ]
+      }
+    }
+  ]
+}

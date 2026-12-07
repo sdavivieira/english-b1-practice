@@ -1,0 +1,437 @@
+{
+  "id": "unit-2",
+  "title": "Unidade 2 · Travel and Tourism",
+  "description": "Revisão curta de Travel and Tourism. 5 partes, 3 variações e 2 questões por sessão. Exercícios inéditos baseados na apostila e no guia de revisão; não reproduzem uma prova original da unidade.",
+  "sections": [
+    {
+      "id": "part-1",
+      "title": "Parte I · Listening",
+      "topic": "Informações e situações de viagem",
+      "summary": "Ouça a fala e identifique se a pessoa pede horário, direção, preço ou ajuda durante uma viagem. Escolha a resposta que atende ao pedido, sem se prender apenas a uma palavra conhecida. O áudio usa voz sintética do navegador.",
+      "formula": "intenção do viajante + contexto → resposta adequada",
+      "examples": [
+        "Where should I leave my luggage?",
+        "You can leave it in the lockers downstairs."
+      ],
+      "sourceParts": "Parte I • organização de revisão autoral a partir da unidade e do guia; estrutura da prova original não confirmada",
+      "variations": {
+        "A": [
+          {
+            "id": "u2-p1-A-1",
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "Excuse me, which platform does the train to Oxford leave from?",
+            "options": [
+              "Platform four, on your left.",
+              "I bought a blue suitcase.",
+              "The hotel room was comfortable."
+            ],
+            "answers": ["Platform four, on your left."],
+            "explanation": "A pessoa pergunta de qual plataforma sai o trem. A resposta adequada informa o número da plataforma e sua localização.",
+            "rule": "Which platform pergunta a plataforma de embarque; responda com uma identificação ou direção.",
+            "example": "Which platform is it? — Platform seven, beside the café."
+          },
+          {
+            "id": "u2-p1-A-2",
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "Is breakfast included in the room price?",
+            "options": [
+              "The museum closed an hour ago.",
+              "Yes, we serve it from seven until ten.",
+              "My passport expires next year."
+            ],
+            "answers": ["Yes, we serve it from seven until ten."],
+            "explanation": "A pergunta verifica se o café da manhã está incluído na hospedagem. A resposta confirma isso e acrescenta os horários.",
+            "rule": "Is ... included? pergunta se um serviço faz parte do preço; uma resposta com yes ou no pode acrescentar detalhes.",
+            "example": "Is the airport transfer included? — Yes, there is no extra charge."
+          }
+        ],
+        "B": [
+          {
+            "id": "u2-p1-B-1",
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "How long does the bus journey to the airport take?",
+            "options": [
+              "I stayed there last winter.",
+              "The ticket office is closed.",
+              "About forty minutes in normal traffic."
+            ],
+            "answers": ["About forty minutes in normal traffic."],
+            "explanation": "How long pergunta a duração da viagem, não onde comprar a passagem. Forty minutes informa o tempo necessário.",
+            "rule": "How long ... take? → duração, como twenty minutes ou two hours.",
+            "example": "How long does the ferry crossing take? — Around an hour."
+          },
+          {
+            "id": "u2-p1-B-2",
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "I think I left my backpack on the bus. What should I do?",
+            "options": [
+              "Contact the bus company's lost property office.",
+              "We spent three nights by the sea.",
+              "The castle was built many years ago."
+            ],
+            "answers": ["Contact the bus company's lost property office."],
+            "explanation": "A pessoa pede orientação porque esqueceu um objeto no ônibus. Procurar o setor de achados e perdidos é uma resposta diretamente relacionada ao problema.",
+            "rule": "What should I do? pede conselho; use uma ação relevante para a situação apresentada.",
+            "example": "I lost my bag at the station. — Ask at the information desk."
+          }
+        ],
+        "C": [
+          {
+            "id": "u2-p1-C-1",
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "Could we have a room with two single beds, please?",
+            "options": [
+              "The next train is delayed.",
+              "Certainly. I will check which rooms are available.",
+              "I took lots of photos yesterday."
+            ],
+            "answers": ["Certainly. I will check which rooms are available."],
+            "explanation": "O hóspede solicita um tipo de quarto. A resposta aceita verificar a disponibilidade, em vez de falar sobre outro assunto da viagem.",
+            "rule": "Could we have ...? é um pedido educado; responda aceitando, verificando a disponibilidade ou explicando uma limitação.",
+            "example": "Could we have a quieter room? — Let me check for you."
+          },
+          {
+            "id": "u2-p1-C-2",
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "Does this ticket allow me to visit the tower as well as the castle?",
+            "options": [
+              "My flight arrived yesterday evening.",
+              "The suitcase belongs to my brother.",
+              "Yes, entry to both buildings is included."
+            ],
+            "answers": ["Yes, entry to both buildings is included."],
+            "explanation": "A pergunta verifica se a mesma entrada permite visitar dois locais. Both buildings responde diretamente sobre a torre e o castelo.",
+            "rule": "As well as acrescenta um segundo elemento: a pessoa quer saber se o ingresso cobre os dois.",
+            "example": "Can I visit the garden as well as the house? — Yes, both are included."
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-2",
+      "title": "Parte II · Vocabulary",
+      "topic": "Documentos, bagagem e serviços de viagem",
+      "summary": "Pratique palavras frequentes em aeroportos, hotéis e relatos de férias. Passport é um documento; suitcase é um tipo de mala; souvenir é uma lembrança de viagem. Accommodation se refere à hospedagem e normalmente é incontável. Board significa embarcar e delay significa atraso.",
+      "formula": "board a plane • book accommodation • a flight delay",
+      "examples": [
+        "Keep your passport in a safe place.",
+        "We booked accommodation near the old town."
+      ],
+      "sourceParts": "Parte II • organização de revisão autoral a partir da unidade e do guia; estrutura da prova original não confirmada",
+      "variations": {
+        "A": [
+          {
+            "id": "u2-p2-A-1",
+            "type": "choice",
+            "prompt": "The border officer checked the photo in my ___ before letting me enter the country.",
+            "options": ["passport", "guidebook", "souvenir"],
+            "answers": ["passport"],
+            "explanation": "Passport é o documento de identificação usado em viagens internacionais. O contexto menciona um agente de fronteira conferindo uma fotografia.",
+            "rule": "Passport = passaporte, documento de viagem.",
+            "example": "The officer asked to see Elena's passport."
+          },
+          {
+            "id": "u2-p2-A-2",
+            "type": "choice",
+            "prompt": "I packed my clothes in a large ___ with wheels and a handle.",
+            "options": ["platform", "suitcase", "ticket"],
+            "answers": ["suitcase"],
+            "explanation": "Suitcase é a mala em que guardamos roupas para viajar. Rodas e alça reforçam essa identificação.",
+            "rule": "Pack a suitcase = arrumar uma mala.",
+            "example": "His suitcase was too heavy to lift onto the train."
+          }
+        ],
+        "B": [
+          {
+            "id": "u2-p2-B-1",
+            "type": "choice",
+            "prompt": "I bought a small wooden boat as a ___ to remind me of the island.",
+            "options": ["passport", "delay", "souvenir"],
+            "answers": ["souvenir"],
+            "explanation": "Souvenir é um objeto comprado ou guardado como lembrança de um lugar visitado. A expressão to remind me explica essa finalidade.",
+            "rule": "A souvenir of/from a trip = uma lembrança da viagem.",
+            "example": "We brought home a colourful bowl as a souvenir."
+          },
+          {
+            "id": "u2-p2-B-2",
+            "type": "choice",
+            "prompt": "We need to book ___ for three nights; a small guesthouse would be fine.",
+            "options": ["accommodation", "traffic", "currency"],
+            "answers": ["accommodation"],
+            "explanation": "Accommodation significa hospedagem. O número de noites e a opção de ficar em uma pousada deixam claro o que precisa ser reservado.",
+            "rule": "Accommodation normalmente é incontável: book accommodation, sem a/an.",
+            "example": "Our accommodation was close to the railway station."
+          }
+        ],
+        "C": [
+          {
+            "id": "u2-p2-C-1",
+            "type": "choice",
+            "prompt": "Please have your boarding pass ready before you ___ the plane.",
+            "options": ["land", "board", "delay"],
+            "answers": ["board"],
+            "explanation": "Board significa embarcar em um meio de transporte. O passageiro apresenta o cartão de embarque antes de entrar no avião.",
+            "rule": "Board + veículo, sem preposição: board the plane/train/bus.",
+            "example": "Passengers can board the ferry at gate two."
+          },
+          {
+            "id": "u2-p2-C-2",
+            "type": "choice",
+            "prompt": "Our train left thirty minutes late because of a signal problem. There was a half-hour ___.",
+            "options": ["souvenir", "passport", "delay"],
+            "answers": ["delay"],
+            "explanation": "Delay é um atraso. A saída trinta minutos depois do horário previsto corresponde a a half-hour delay.",
+            "rule": "A delay of thirty minutes = a thirty-minute delay.",
+            "example": "We had a short delay before take-off."
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-3",
+      "title": "Parte III · Word completion",
+      "topic": "Palavras de viagem no contexto",
+      "summary": "Complete a palavra inteira, incluindo a letra inicial fornecida. Confira o número de letras, o sentido da frase e a grafia. Accommodation tem dois c e dois m; suitcase e passport são escritos como uma palavra cada.",
+      "formula": "primeira letra + número de letras + contexto → palavra completa",
+      "examples": [
+        "We showed our passports at the border.",
+        "A delay can change your travel plans."
+      ],
+      "sourceParts": "Parte III • organização de revisão autoral a partir da unidade e do guia; estrutura da prova original não confirmada",
+      "variations": {
+        "A": [
+          {
+            "id": "u2-p3-A-1",
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"p\" and has eight letters.\nBefore an international trip, check that your ___ has not expired.\np_______",
+            "answers": ["passport"],
+            "explanation": "Passport tem oito letras e é o documento de viagem que possui data de validade. A frase recomenda verificar se ele não venceu.",
+            "rule": "Passport: p-a-s-s-p-o-r-t. Escreva a palavra inteira.",
+            "example": "My passport is valid for another four years."
+          },
+          {
+            "id": "u2-p3-A-2",
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"s\" and has eight letters.\nThe traveller opened her wheeled ___ and took out a clean shirt.\ns_______",
+            "answers": ["suitcase"],
+            "explanation": "A bagagem com rodas de onde a viajante tira uma camisa é uma suitcase. A palavra tem oito letras e começa com s.",
+            "rule": "Suitcase é uma palavra só, com oito letras.",
+            "example": "I put a luggage label on my suitcase."
+          }
+        ],
+        "B": [
+          {
+            "id": "u2-p3-B-1",
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"s\" and has eight letters.\nThis little model of the tower is a ___ from our holiday.\ns_______",
+            "answers": ["souvenir"],
+            "explanation": "Souvenir é uma lembrança de viagem, como uma pequena réplica de um monumento. Sua grafia tem oito letras.",
+            "rule": "Souvenir: s-o-u-v-e-n-i-r; observe a sequência ou.",
+            "example": "The postcard is a lovely souvenir of our visit."
+          },
+          {
+            "id": "u2-p3-B-2",
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"a\" and has thirteen letters.\nThe travel agent helped us find ___ for a week in a seaside hotel.\na____________",
+            "answers": ["accommodation"],
+            "explanation": "Accommodation significa hospedagem e se encaixa em uma estadia no hotel. A grafia correta tem treze letras, incluindo dois c e dois m.",
+            "rule": "Accommodation: a-c-c-o-m-m-o-d-a-t-i-o-n.",
+            "example": "The price includes accommodation but not meals."
+          }
+        ],
+        "C": [
+          {
+            "id": "u2-p3-C-1",
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"b\" and has five letters.\nWe waited at the gate until it was time to ___ the aircraft.\nb____",
+            "answers": ["board"],
+            "explanation": "Board significa embarcar. A espera no portão termina quando chega a hora de entrar na aeronave.",
+            "rule": "Use board diretamente antes do veículo: board the aircraft.",
+            "example": "Families with young children may board first."
+          },
+          {
+            "id": "u2-p3-C-2",
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"d\" and has five letters.\nThe departure was scheduled for noon, but a two-hour ___ meant we left at two.\nd____",
+            "answers": ["delay"],
+            "explanation": "Delay é o atraso entre o horário previsto e a saída real. O intervalo entre meio-dia e duas da tarde é de duas horas.",
+            "rule": "A two-hour delay = um atraso de duas horas.",
+            "example": "There was no delay on the return journey."
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-4",
+      "title": "Parte IV · Grammar",
+      "topic": "Past simple e past continuous",
+      "summary": "Use o past simple para acontecimentos concluídos em um tempo passado terminado. Depois de did/did not, use o verbo na forma base. Use was/were + verbo com -ing para uma ação que estava em andamento no passado. Com when, uma ação em progresso pode ser interrompida por um evento no past simple.",
+      "formula": "past simple: verb-ed / irregular • did + base • past continuous: was/were + -ing",
+      "examples": [
+        "We explored the harbour last Sunday.",
+        "I was checking the map when the guide called us."
+      ],
+      "sourceParts": "Parte IV • organização de revisão autoral a partir da unidade e do guia; estrutura da prova original não confirmada",
+      "variations": {
+        "A": [
+          {
+            "id": "u2-p4-A-1",
+            "type": "choice",
+            "prompt": "Last April, we ___ to a small village in northern Italy for our holiday.",
+            "options": ["went", "go", "have gone"],
+            "answers": ["went"],
+            "explanation": "Last April indica um período passado terminado. O passado irregular de go é went; não usamos present perfect com esse tempo definido.",
+            "rule": "go → went no past simple; use com um tempo passado terminado.",
+            "example": "They went to the coast last summer."
+          },
+          {
+            "id": "u2-p4-A-2",
+            "type": "choice",
+            "prompt": "Did you ___ the city walls during your visit yesterday?",
+            "options": ["saw", "see", "seen"],
+            "answers": ["see"],
+            "explanation": "Did já marca o passado na pergunta. Por isso, o verbo principal fica na forma base see, não saw ou seen.",
+            "rule": "Did + sujeito + verbo na forma base?",
+            "example": "Did they see the old harbour?"
+          }
+        ],
+        "B": [
+          {
+            "id": "u2-p4-B-1",
+            "type": "choice",
+            "prompt": "The streets ___ very quiet when we arrived early yesterday morning.",
+            "options": ["was", "are", "were"],
+            "answers": ["were"],
+            "explanation": "Streets é plural e a situação ocorreu no passado. A forma passada de be para um sujeito plural é were.",
+            "rule": "I/he/she/it was; you/we/they were.",
+            "example": "The shops were closed when we arrived."
+          },
+          {
+            "id": "u2-p4-B-2",
+            "type": "choice",
+            "prompt": "At eight yesterday evening, I was still at the bus stop. I ___ for the last bus.",
+            "options": ["was waiting", "were waiting", "was wait"],
+            "answers": ["was waiting"],
+            "explanation": "A espera estava em andamento naquele momento do passado. Com I usamos was e acrescentamos -ing ao verbo wait.",
+            "rule": "I + was + verbo com -ing para uma ação em andamento no passado.",
+            "example": "I was looking for the station at that time."
+          }
+        ],
+        "C": [
+          {
+            "id": "u2-p4-C-1",
+            "type": "choice",
+            "prompt": "While we ___ along the coastal road, a tyre suddenly burst.",
+            "options": ["was driving", "were driving", "were drove"],
+            "answers": ["were driving"],
+            "explanation": "A viagem de carro estava em andamento quando o pneu estourou. Com we usamos were driving; o evento pontual aparece em burst.",
+            "rule": "while + past continuous; evento que acontece durante a ação → past simple.",
+            "example": "While they were travelling, their car broke down."
+          },
+          {
+            "id": "u2-p4-C-2",
+            "type": "choice",
+            "prompt": "What ___ you doing when the flight announcement started?",
+            "options": ["did", "was", "were"],
+            "answers": ["were"],
+            "explanation": "A pergunta pede a ação que estava em andamento. O past continuous interrogativo com you usa were antes do sujeito e doing depois dele.",
+            "rule": "Wh-word + was/were + sujeito + verbo com -ing?",
+            "example": "What were you carrying when you dropped your ticket?"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-5",
+      "title": "Parte V · Sentence transformation",
+      "topic": "Reformular acontecimentos e ações em andamento no passado",
+      "summary": "Preserve a pessoa, o momento e o significado da frase. Para ações concluídas, use o past simple; para ações em andamento, use was/were + -ing. Respeite a palavra obrigatória e o limite de três palavras. Contrações são aceitas quando constam nas respostas válidas e preservam a palavra exigida.",
+      "formula": "tempo concluído → past simple • ação em andamento → was/were + -ing • did not + base",
+      "examples": [
+        "The group was in the middle of boarding. → The group was boarding.",
+        "The ferry did not depart. → The ferry did not leave."
+      ],
+      "sourceParts": "Parte V • organização de revisão autoral a partir da unidade e do guia; estrutura da prova original não confirmada",
+      "variations": {
+        "A": [
+          {
+            "id": "u2-p5-A-1",
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words. Use ARRIVED without changing it.\nOur arrival in Madrid was yesterday.\nWe ___ Madrid yesterday.",
+            "answers": ["arrived in"],
+            "maxWords": 3,
+            "requiredWord": "arrived",
+            "explanation": "A frase informa que a chegada ocorreu ontem. Usamos arrived no past simple; antes do nome de uma cidade, a combinação correta é arrive in.",
+            "rule": "arrive in + cidade/país; past simple para yesterday.",
+            "example": "Our arrival in Porto was on Monday. → We arrived in Porto on Monday."
+          },
+          {
+            "id": "u2-p5-A-2",
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words. Use BOUGHT without changing it.\nLeo purchased two tickets yesterday.\nLeo ___ yesterday.",
+            "answers": ["bought two tickets"],
+            "maxWords": 3,
+            "requiredWord": "bought",
+            "explanation": "Purchased e bought expressam a mesma compra. Bought é o passado irregular de buy; two tickets deve ser mantido para preservar o objeto e a quantidade.",
+            "rule": "buy → bought; mantenha objeto e quantidade ao reformular.",
+            "example": "I purchased a return ticket. → I bought a return ticket."
+          }
+        ],
+        "B": [
+          {
+            "id": "u2-p5-B-1",
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words. Use PACKING without changing it.\nAt nine o'clock, I was in the middle of packing my bag.\nAt nine o'clock, I ___ my bag.",
+            "answers": ["was packing"],
+            "maxWords": 3,
+            "requiredWord": "packing",
+            "explanation": "In the middle of mostra que a ação estava em andamento. Was packing mantém esse sentido no past continuous.",
+            "rule": "I was + verbo com -ing para uma ação em progresso no passado.",
+            "example": "I was in the middle of checking the timetable. → I was checking the timetable."
+          },
+          {
+            "id": "u2-p5-B-2",
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words. Use WALKING without changing it.\nRosa's phone rang during her walk to the station.\nRosa ___ to the station when her phone rang.",
+            "answers": ["was walking"],
+            "maxWords": 3,
+            "requiredWord": "walking",
+            "explanation": "O telefone tocou durante a caminhada. A ação em andamento fica no past continuous, was walking, enquanto rang indica o acontecimento pontual.",
+            "rule": "past continuous + when + past simple.",
+            "example": "Nina was walking to the hotel when she met a friend."
+          }
+        ],
+        "C": [
+          {
+            "id": "u2-p5-C-1",
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words. Use LEAVE without changing it.\nOur flight did not depart on time.\nOur flight ___ on time.",
+            "answers": ["did not leave", "didn't leave"],
+            "maxWords": 3,
+            "requiredWord": "leave",
+            "explanation": "Depart e leave podem significar partir. A negativa no past simple usa did not ou didn't e mantém leave na forma base, sem usar left.",
+            "rule": "did not / didn't + verbo na forma base.",
+            "example": "The coach did not depart early. → The coach didn't leave early."
+          },
+          {
+            "id": "u2-p5-C-2",
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words. Use SLEEPING without changing it.\nAt midnight, the tourists were awake; they were not asleep.\nThe tourists ___ at midnight.",
+            "answers": ["were not sleeping", "weren't sleeping"],
+            "maxWords": 3,
+            "requiredWord": "sleeping",
+            "explanation": "Estar acordado significa não estar dormindo. O sujeito plural tourists exige were; a negativa pode usar were not sleeping ou weren't sleeping.",
+            "rule": "sujeito plural + were not / weren't + verbo com -ing.",
+            "example": "The passengers were awake. → The passengers weren't sleeping."
+          }
+        ]
+      }
+    }
+  ]
+}

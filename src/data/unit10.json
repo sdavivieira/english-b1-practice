@@ -1,0 +1,437 @@
+{
+  "id": "unit-10",
+  "title": "Unidade 10 · Values",
+  "description": "Revisão curta de Values. 5 partes, 3 variações e 2 questões por sessão. Exercícios inéditos baseados nos conteúdos da unidade.",
+  "sections": [
+    {
+      "id": "part-1",
+      "title": "Parte I · Listening",
+      "topic": "Compreensão e respostas em situações do dia a dia",
+      "summary": "Ouça a fala em inglês e escolha a resposta mais adequada. Identifique a intenção: convite, pedido, pergunta ou comentário. A voz é sintética, gerada pelo navegador.",
+      "formula": "intenção + contexto → resposta adequada",
+      "examples": [
+        "What would you do if you found a wallet?",
+        "I would take it to the police."
+      ],
+      "sourceParts": "Parte I • resposta a falas • revisão curta, não é a prova integral",
+      "variations": {
+        "A": [
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "What would you do if you found a wallet?",
+            "options": [
+              "I would take it to the police.",
+              "I found it last Tuesday.",
+              "It is made of leather."
+            ],
+            "answers": ["I would take it to the police."],
+            "explanation": "A pergunta é hipotética; would apresenta a ação imaginada.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "What would you do if you found a wallet? — I would take it to the police.",
+            "id": "u10-p1-A-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "I am sorry I broke your mug.",
+            "options": [
+              "There is not enough milk.",
+              "I bought it at the market.",
+              "Do not worry. It was an accident."
+            ],
+            "answers": ["Do not worry. It was an accident."],
+            "explanation": "A resposta aceita o pedido de desculpas e tranquiliza a pessoa.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "I am sorry I broke your mug. — Do not worry. It was an accident.",
+            "id": "u10-p1-A-2"
+          }
+        ],
+        "B": [
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "Could you turn the music down, please?",
+            "options": [
+              "Yes, it was too expensive.",
+              "Of course. Is that better?",
+              "I have a few cousins."
+            ],
+            "answers": ["Of course. Is that better?"],
+            "explanation": "Turn down significa reduzir o volume; a resposta atende ao pedido.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "Could you turn the music down, please? — Of course. Is that better?",
+            "id": "u10-p1-B-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "There is not enough food for everyone.",
+            "options": [
+              "I will make some more sandwiches.",
+              "It is the tallest building.",
+              "I have known her since school."
+            ],
+            "answers": ["I will make some more sandwiches."],
+            "explanation": "A resposta oferece uma solução para a falta de comida.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "There is not enough food for everyone. — I will make some more sandwiches.",
+            "id": "u10-p1-B-2"
+          }
+        ],
+        "C": [
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "Would you like a little more tea?",
+            "options": [
+              "No, I have never met him.",
+              "It was too far to walk.",
+              "Yes, just a small amount, please."
+            ],
+            "answers": ["Yes, just a small amount, please."],
+            "explanation": "A oferta é de uma pequena quantidade de chá.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "Would you like a little more tea? — Yes, just a small amount, please.",
+            "id": "u10-p1-C-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "I forgot your birthday. I am really sorry.",
+            "options": [
+              "The book was written last year.",
+              "That is all right. Thank you for calling.",
+              "We should catch the early train."
+            ],
+            "answers": ["That is all right. Thank you for calling."],
+            "explanation": "A resposta aceita a desculpa de modo adequado.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "I forgot your birthday. I am really sorry. — That is all right. Thank you for calling.",
+            "id": "u10-p1-C-2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-2",
+      "title": "Parte II · Vocabulary",
+      "topic": "Vocabulário: Values",
+      "summary": "Use o contexto para identificar o significado. Na parte de completar, escreva a palavra ou expressão inteira, mantendo a letra inicial indicada.",
+      "formula": "contexto → significado → forma correta",
+      "examples": [
+        "I want to give up smoking because it is bad for my health.",
+        "Can you look after my cat while I am away?"
+      ],
+      "sourceParts": "Parte II • múltipla escolha • revisão curta, não é a prova integral",
+      "variations": {
+        "A": [
+          {
+            "type": "choice",
+            "prompt": "I want to ___ smoking because it is bad for my health.",
+            "options": ["give up", "turn on", "look after"],
+            "answers": ["give up"],
+            "explanation": "Neste contexto, “give up” significa abandonar um hábito. I want to give up smoking because it is bad for my health.",
+            "rule": "give up: abandonar um hábito. Observe a posição e o significado no contexto.",
+            "example": "Never give up trying just because the first attempt was difficult.",
+            "id": "u10-p2-A-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "Can you ___ my cat while I am away?",
+            "options": ["give up", "turn down", "look after"],
+            "answers": ["look after"],
+            "explanation": "Neste contexto, “look after” significa cuidar de. Can you look after my cat while I am away?",
+            "rule": "look after: cuidar de. Observe a posição e o significado no contexto.",
+            "example": "My grandparents look after the children after school.",
+            "id": "u10-p2-A-2"
+          }
+        ],
+        "B": [
+          {
+            "type": "choice",
+            "prompt": "The radio is too loud. Please ___ the volume.",
+            "options": ["give back", "turn down", "look for"],
+            "answers": ["turn down"],
+            "explanation": "Neste contexto, “turn down” significa diminuir o volume. The radio is too loud. Please turn down the volume.",
+            "rule": "turn down: diminuir o volume. Observe a posição e o significado no contexto.",
+            "example": "Could you turn down the music? I am trying to study.",
+            "id": "u10-p2-B-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "It was a difficult ___, but I chose to move abroad.",
+            "options": ["decision", "decide", "decisive"],
+            "answers": ["decision"],
+            "explanation": "Neste contexto, “decision” significa decisão, substantivo. It was a difficult decision, but I chose to move abroad.",
+            "rule": "decision: decisão, substantivo. Observe a posição e o significado no contexto.",
+            "example": "After a long discussion, we made a decision.",
+            "id": "u10-p2-B-2"
+          }
+        ],
+        "C": [
+          {
+            "type": "choice",
+            "prompt": "Thank you for your ___ and help.",
+            "options": ["kind", "kindly", "kindness"],
+            "answers": ["kindness"],
+            "explanation": "Neste contexto, “kindness” significa bondade, substantivo. Thank you for your kindness and help.",
+            "rule": "kindness: bondade, substantivo. Observe a posição e o significado no contexto.",
+            "example": "Her kindness made the new student feel welcome.",
+            "id": "u10-p2-C-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "Spending time with friends brings me ___.",
+            "options": ["happily", "happiness", "happy"],
+            "answers": ["happiness"],
+            "explanation": "Neste contexto, “happiness” significa felicidade, substantivo. Spending time with friends brings me happiness.",
+            "rule": "happiness: felicidade, substantivo. Observe a posição e o significado no contexto.",
+            "example": "They smiled with happiness when they heard the good news.",
+            "id": "u10-p2-C-2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-3",
+      "title": "Parte III · Word completion",
+      "topic": "Vocabulário: Values",
+      "summary": "Use o contexto para identificar o significado. Na parte de completar, escreva a palavra ou expressão inteira, mantendo a letra inicial indicada.",
+      "formula": "contexto → significado → forma correta",
+      "examples": [
+        "I want to give up smoking because it is bad for my health.",
+        "Can you look after my cat while I am away?"
+      ],
+      "sourceParts": "Parte III • completar palavras • revisão curta, não é a prova integral",
+      "variations": {
+        "A": [
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word or expression. It starts with \"g\".\nNever ___ trying just because the first attempt was difficult.\ng___ __",
+            "answers": ["give up"],
+            "explanation": "A resposta é “give up” (abandonar um hábito). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "give up: abandonar um hábito. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "I want to give up smoking because it is bad for my health.",
+            "id": "u10-p3-A-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word or expression. It starts with \"l\".\nMy grandparents ___ the children after school.\nl___ _____",
+            "answers": ["look after"],
+            "explanation": "A resposta é “look after” (cuidar de). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "look after: cuidar de. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "Can you look after my cat while I am away?",
+            "id": "u10-p3-A-2"
+          }
+        ],
+        "B": [
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word or expression. It starts with \"t\".\nCould you ___ the music? I am trying to study.\nt___ ____",
+            "answers": ["turn down"],
+            "explanation": "A resposta é “turn down” (diminuir o volume). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "turn down: diminuir o volume. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "The radio is too loud. Please turn down the volume.",
+            "id": "u10-p3-B-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"d\".\nAfter a long discussion, we made a ___.\nd_______",
+            "answers": ["decision"],
+            "explanation": "A resposta é “decision” (decisão, substantivo). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "decision: decisão, substantivo. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "It was a difficult decision, but I chose to move abroad.",
+            "id": "u10-p3-B-2"
+          }
+        ],
+        "C": [
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"k\".\nHer ___ made the new student feel welcome.\nk_______",
+            "answers": ["kindness"],
+            "explanation": "A resposta é “kindness” (bondade, substantivo). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "kindness: bondade, substantivo. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "Thank you for your kindness and help.",
+            "id": "u10-p3-C-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"h\".\nThey smiled with ___ when they heard the good news.\nh________",
+            "answers": ["happiness"],
+            "explanation": "A resposta é “happiness” (felicidade, substantivo). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "happiness: felicidade, substantivo. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "Spending time with friends brings me happiness.",
+            "id": "u10-p3-C-2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-4",
+      "title": "Parte IV · Grammar",
+      "topic": "Second conditional, quantificadores, too/enough",
+      "summary": "O second conditional expressa situações hipotéticas: if + past simple, would + verbo. Use many com contáveis plurais e much com incontáveis; a few indica alguns contáveis e a little, uma pequena quantidade incontável. Too vem antes de adjetivos; enough vem depois de adjetivos e antes de substantivos. Referência: Grammar Focus, unidade 10, página 162 da apostila.",
+      "formula": "if + past, would + verbo • too + adjetivo • adjetivo + enough",
+      "examples": [
+        "If I had time, I would help.",
+        "This room is not big enough."
+      ],
+      "sourceParts": "Parte IV • gramática em contexto • revisão curta, não é a prova integral",
+      "variations": {
+        "A": [
+          {
+            "type": "choice",
+            "prompt": "If I ___ more money, I would support the local charity.",
+            "options": ["had", "have", "would have"],
+            "answers": ["had"],
+            "explanation": "No second conditional, a oração com if usa past simple.",
+            "rule": "if + past, would + verbo",
+            "example": "If I had time, I would volunteer.",
+            "id": "u10-p4-A-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "If she lived nearby, we ___ her more often.",
+            "options": ["will visit", "visited", "would visit"],
+            "answers": ["would visit"],
+            "explanation": "A consequência hipotética usa would + verbo base.",
+            "rule": "would + verbo",
+            "example": "We would help if we could.",
+            "id": "u10-p4-A-2"
+          }
+        ],
+        "B": [
+          {
+            "type": "choice",
+            "prompt": "There are too ___ cars on this narrow street.",
+            "options": ["little", "many", "much"],
+            "answers": ["many"],
+            "explanation": "Cars é contável plural; o quantificador é many.",
+            "rule": "many + contável plural",
+            "example": "There are too many people.",
+            "id": "u10-p4-B-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "There is not ___ information in this short report.",
+            "options": ["enough", "many", "a few"],
+            "answers": ["enough"],
+            "explanation": "Information é incontável. Enough antes do substantivo indica quantidade suficiente.",
+            "rule": "enough + substantivo",
+            "example": "We do not have enough time.",
+            "id": "u10-p4-B-2"
+          }
+        ],
+        "C": [
+          {
+            "type": "choice",
+            "prompt": "This suitcase is ___ heavy for me to lift.",
+            "options": ["enough", "many", "too"],
+            "answers": ["too"],
+            "explanation": "Too antes de heavy indica excesso que impede a ação.",
+            "rule": "too + adjetivo + to",
+            "example": "The box is too heavy to carry.",
+            "id": "u10-p4-C-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "Only two people came early. There were just ___ guests in the room.",
+            "options": ["much", "a few", "a little"],
+            "answers": ["a few"],
+            "explanation": "Guests é contável plural; a few significa alguns.",
+            "rule": "a few + contável plural",
+            "example": "There are a few chairs.",
+            "id": "u10-p4-C-2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-5",
+      "title": "Parte V · Sentence transformation",
+      "topic": "Second conditional, quantificadores, too/enough",
+      "summary": "O second conditional expressa situações hipotéticas: if + past simple, would + verbo. Use many com contáveis plurais e much com incontáveis; a few indica alguns contáveis e a little, uma pequena quantidade incontável. Too vem antes de adjetivos; enough vem depois de adjetivos e antes de substantivos. Referência: Grammar Focus, unidade 10, página 162 da apostila.",
+      "formula": "if + past, would + verbo • too + adjetivo • adjetivo + enough",
+      "examples": [
+        "If I had time, I would help.",
+        "This room is not big enough."
+      ],
+      "sourceParts": "Parte V • transformação, até 3 palavras • revisão curta, não é a prova integral",
+      "variations": {
+        "A": [
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words. Use the word COULD without changing it.\nI do not have a garden, so I cannot grow vegetables.\nIf I had a garden, I ___ vegetables.",
+            "answers": ["could grow"],
+            "explanation": "A capacidade hipotética pode ser expressa por could + verbo.",
+            "rule": "if + past, could + verbo",
+            "example": "If I had a car, I could drive there.",
+            "maxWords": 3,
+            "requiredWord": "could",
+            "id": "u10-p5-A-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words. Use the word ENOUGH without changing it.\nThis coat is too small for me.\nThis coat is not ___ for me.",
+            "answers": ["big enough", "large enough"],
+            "explanation": "Too small equivale a not big enough. Enough vem após o adjetivo.",
+            "rule": "adjetivo + enough",
+            "example": "The room is not warm enough.",
+            "maxWords": 3,
+            "requiredWord": "enough",
+            "id": "u10-p5-A-2"
+          }
+        ],
+        "B": [
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words. Use the word ENOUGH without changing it.\nThere is too little time to finish.\nThere is not ___ to finish.",
+            "answers": ["enough time"],
+            "explanation": "Too little time indica tempo insuficiente: not enough time.",
+            "rule": "enough + substantivo",
+            "example": "We have enough money.",
+            "maxWords": 3,
+            "requiredWord": "enough",
+            "id": "u10-p5-B-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words. Use the word COULD without changing it.\nI cannot buy the bike because I do not have enough money.\nIf I had enough money, I ___ the bike.",
+            "answers": ["could buy"],
+            "explanation": "A falta real de dinheiro vira uma condição hipotética com capacidade.",
+            "rule": "if + past, could + verbo",
+            "example": "If I had a ticket, I could enter.",
+            "maxWords": 3,
+            "requiredWord": "could",
+            "id": "u10-p5-B-2"
+          }
+        ],
+        "C": [
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words. Use the word FEW without changing it.\nThere are not many apples left, but there are some.\nThere are only ___ apples left.",
+            "answers": ["a few"],
+            "explanation": "A few indica uma pequena quantidade positiva de itens contáveis.",
+            "rule": "a few + contável plural",
+            "example": "I have a few questions.",
+            "maxWords": 3,
+            "requiredWord": "few",
+            "id": "u10-p5-C-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words. Use the word ENOUGH without changing it.\nThe soup is too hot to eat.\nThe soup is not ___ to eat.",
+            "answers": ["cool enough"],
+            "explanation": "Too hot equivale a not cool enough neste contexto.",
+            "rule": "adjetivo + enough",
+            "example": "The drink is cool enough now.",
+            "maxWords": 3,
+            "requiredWord": "enough",
+            "id": "u10-p5-C-2"
+          }
+        ]
+      }
+    }
+  ]
+}

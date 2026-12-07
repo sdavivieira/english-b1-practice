@@ -1,0 +1,434 @@
+{
+  "id": "unit-5",
+  "title": "Unidade 5 · Work",
+  "description": "Revisão curta de Work. 5 partes, 3 variações e 2 questões por sessão. Exercícios inéditos baseados nos conteúdos da unidade.",
+  "sections": [
+    {
+      "id": "part-1",
+      "title": "Parte I · Listening",
+      "topic": "Compreensão e respostas em situações do dia a dia",
+      "summary": "Ouça a fala em inglês e escolha a resposta mais adequada. Identifique a intenção: convite, pedido, pergunta ou comentário. A voz é sintética, gerada pelo navegador.",
+      "formula": "intenção + contexto → resposta adequada",
+      "examples": ["What do you do for a living?", "I am a dental nurse."],
+      "sourceParts": "Parte I • resposta a falas • revisão curta, não é a prova integral",
+      "variations": {
+        "A": [
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "What do you do for a living?",
+            "options": [
+              "I am a dental nurse.",
+              "I am fine, thanks.",
+              "It is half past four."
+            ],
+            "answers": ["I am a dental nurse."],
+            "explanation": "A expressão for a living pergunta a profissão.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "What do you do for a living? — I am a dental nurse.",
+            "id": "u5-p1-A-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "Do we have to wear a uniform here?",
+            "options": [
+              "No, I live near a park.",
+              "It might rain on Sunday.",
+              "Yes, it is a company rule."
+            ],
+            "answers": ["Yes, it is a company rule."],
+            "explanation": "Have to pergunta sobre obrigação; a resposta confirma uma regra.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "Do we have to wear a uniform here? — Yes, it is a company rule.",
+            "id": "u5-p1-A-2"
+          }
+        ],
+        "B": [
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "May I leave early today?",
+            "options": [
+              "The interview was yesterday.",
+              "Yes, as long as you finish the report.",
+              "I left it in my bag."
+            ],
+            "answers": ["Yes, as long as you finish the report."],
+            "explanation": "A pessoa pede permissão; a resposta permite sob uma condição.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "May I leave early today? — Yes, as long as you finish the report.",
+            "id": "u5-p1-B-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "How did your job interview go?",
+            "options": [
+              "Quite well. They seemed interested.",
+              "It is on the top shelf.",
+              "You must not park there."
+            ],
+            "answers": ["Quite well. They seemed interested."],
+            "explanation": "A pergunta pede uma avaliação de uma entrevista passada.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "How did your job interview go? — Quite well. They seemed interested.",
+            "id": "u5-p1-B-2"
+          }
+        ],
+        "C": [
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "Could you send me your application by Friday?",
+            "options": [
+              "I work in the kitchen.",
+              "It is made of plastic.",
+              "Of course, I will email it tomorrow."
+            ],
+            "answers": ["Of course, I will email it tomorrow."],
+            "explanation": "O pedido tem uma data-limite; a resposta confirma que enviará o documento.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "Could you send me your application by Friday? — Of course, I will email it tomorrow.",
+            "id": "u5-p1-C-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "Will you be working from home next week?",
+            "options": [
+              "I have two brothers.",
+              "Maybe. My manager has not decided yet.",
+              "It is the red button."
+            ],
+            "answers": ["Maybe. My manager has not decided yet."],
+            "explanation": "Maybe corresponde à incerteza de uma previsão sobre trabalho.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "Will you be working from home next week? — Maybe. My manager has not decided yet.",
+            "id": "u5-p1-C-2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-2",
+      "title": "Parte II · Vocabulary",
+      "topic": "Vocabulário: Work",
+      "summary": "Use o contexto para identificar o significado. Na parte de completar, escreva a palavra ou expressão inteira, mantendo a letra inicial indicada.",
+      "formula": "contexto → significado → forma correta",
+      "examples": [
+        "My salary is paid into my account at the end of each month.",
+        "Marta works in the same team as me. She is my colleague."
+      ],
+      "sourceParts": "Parte II • múltipla escolha • revisão curta, não é a prova integral",
+      "variations": {
+        "A": [
+          {
+            "type": "choice",
+            "prompt": "My ___ is paid into my account at the end of each month.",
+            "options": ["salary", "receipt", "discount"],
+            "answers": ["salary"],
+            "explanation": "Neste contexto, “salary” significa salário fixo. My salary is paid into my account at the end of each month.",
+            "rule": "salary: salário fixo. Observe a posição e o significado no contexto.",
+            "example": "The company offers a good annual salary.",
+            "id": "u5-p2-A-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "Marta works in the same team as me. She is my ___.",
+            "options": ["customer", "neighbour", "colleague"],
+            "answers": ["colleague"],
+            "explanation": "Neste contexto, “colleague” significa colega de trabalho. Marta works in the same team as me. She is my colleague.",
+            "rule": "colleague: colega de trabalho. Observe a posição e o significado no contexto.",
+            "example": "I asked a colleague at the office to check my report.",
+            "id": "u5-p2-A-2"
+          }
+        ],
+        "B": [
+          {
+            "type": "choice",
+            "prompt": "I have a job ___ with the manager tomorrow.",
+            "options": ["holiday", "interview", "retirement"],
+            "answers": ["interview"],
+            "explanation": "Neste contexto, “interview” significa entrevista. I have a job interview with the manager tomorrow.",
+            "rule": "interview: entrevista. Observe a posição e o significado no contexto.",
+            "example": "Before hiring me, the company invited me to an interview.",
+            "id": "u5-p2-B-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "Please complete the job ___ form.",
+            "options": ["application", "instruction", "invitation"],
+            "answers": ["application"],
+            "explanation": "Neste contexto, “application” significa candidatura. Please complete the job application form.",
+            "rule": "application: candidatura. Observe a posição e o significado no contexto.",
+            "example": "My job application includes my CV and a short letter.",
+            "id": "u5-p2-B-2"
+          }
+        ],
+        "C": [
+          {
+            "type": "choice",
+            "prompt": "Our ___ leads the team and organises our work.",
+            "options": ["passenger", "patient", "manager"],
+            "answers": ["manager"],
+            "explanation": "Neste contexto, “manager” significa gerente. Our manager leads the team and organises our work.",
+            "rule": "manager: gerente. Observe a posição e o significado no contexto.",
+            "example": "The store manager is responsible for all the staff.",
+            "id": "u5-p2-C-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "The job requires two years of teaching ___.",
+            "options": ["fashion", "experience", "permission"],
+            "answers": ["experience"],
+            "explanation": "Neste contexto, “experience” significa experiência. The job requires two years of teaching experience.",
+            "rule": "experience: experiência. Observe a posição e o significado no contexto.",
+            "example": "I gained useful work experience during my summer placement.",
+            "id": "u5-p2-C-2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-3",
+      "title": "Parte III · Word completion",
+      "topic": "Vocabulário: Work",
+      "summary": "Use o contexto para identificar o significado. Na parte de completar, escreva a palavra ou expressão inteira, mantendo a letra inicial indicada.",
+      "formula": "contexto → significado → forma correta",
+      "examples": [
+        "My salary is paid into my account at the end of each month.",
+        "Marta works in the same team as me. She is my colleague."
+      ],
+      "sourceParts": "Parte III • completar palavras • revisão curta, não é a prova integral",
+      "variations": {
+        "A": [
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"s\".\nThe company offers a good annual ___.\ns_____",
+            "answers": ["salary"],
+            "explanation": "A resposta é “salary” (salário fixo). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "salary: salário fixo. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "My salary is paid into my account at the end of each month.",
+            "id": "u5-p3-A-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"c\".\nI asked a ___ at the office to check my report.\nc________",
+            "answers": ["colleague"],
+            "explanation": "A resposta é “colleague” (colega de trabalho). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "colleague: colega de trabalho. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "Marta works in the same team as me. She is my colleague.",
+            "id": "u5-p3-A-2"
+          }
+        ],
+        "B": [
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"i\".\nBefore hiring me, the company invited me to an ___.\ni________",
+            "answers": ["interview"],
+            "explanation": "A resposta é “interview” (entrevista). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "interview: entrevista. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "I have a job interview with the manager tomorrow.",
+            "id": "u5-p3-B-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"a\".\nMy job ___ includes my CV and a short letter.\na__________",
+            "answers": ["application"],
+            "explanation": "A resposta é “application” (candidatura). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "application: candidatura. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "Please complete the job application form.",
+            "id": "u5-p3-B-2"
+          }
+        ],
+        "C": [
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"m\".\nThe store ___ is responsible for all the staff.\nm______",
+            "answers": ["manager"],
+            "explanation": "A resposta é “manager” (gerente). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "manager: gerente. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "Our manager leads the team and organises our work.",
+            "id": "u5-p3-C-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"e\".\nI gained useful work ___ during my summer placement.\ne_________",
+            "answers": ["experience"],
+            "explanation": "A resposta é “experience” (experiência). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "experience: experiência. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "The job requires two years of teaching experience.",
+            "id": "u5-p3-C-2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-4",
+      "title": "Parte IV · Grammar",
+      "topic": "Obrigação, permissão e previsões",
+      "summary": "Have to e must expressam obrigação. Must not indica proibição; do not have to indica ausência de necessidade. Can expressa permissão. Will e might podem prever acontecimentos, sendo might uma possibilidade incerta. Referência: Grammar Focus, unidade 5, página 152 da apostila.",
+      "formula": "must/can/might + verbo • have to + verbo",
+      "examples": [
+        "You must wear a helmet.",
+        "You do not have to work on Sunday."
+      ],
+      "sourceParts": "Parte IV • gramática em contexto • revisão curta, não é a prova integral",
+      "variations": {
+        "A": [
+          {
+            "type": "choice",
+            "prompt": "Safety rule: all visitors ___ wear a helmet on this site.",
+            "options": ["must", "might", "must not"],
+            "answers": ["must"],
+            "explanation": "A regra exige capacete; must indica obrigação.",
+            "rule": "must + verbo",
+            "example": "Workers must wear boots.",
+            "id": "u5-p4-A-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "This is a smoke-free office. You ___ smoke inside.",
+            "options": ["do not have to", "might", "must not"],
+            "answers": ["must not"],
+            "explanation": "Must not significa proibição; do not have to seria falta de necessidade.",
+            "rule": "must not + verbo",
+            "example": "You must not enter.",
+            "id": "u5-p4-A-2"
+          }
+        ],
+        "B": [
+          {
+            "type": "choice",
+            "prompt": "Tomorrow is optional training. You ___ attend if you do not want to.",
+            "options": ["have to", "do not have to", "must not"],
+            "answers": ["do not have to"],
+            "explanation": "O treinamento é opcional: não há obrigação de ir.",
+            "rule": "do not have to + verbo",
+            "example": "We do not have to work today.",
+            "id": "u5-p4-B-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "I am not sure about the promotion. I ___ get it.",
+            "options": ["might", "must to", "am might"],
+            "answers": ["might"],
+            "explanation": "Might apresenta uma possibilidade incerta sem to.",
+            "rule": "might + verbo",
+            "example": "She might change jobs.",
+            "id": "u5-p4-B-2"
+          }
+        ],
+        "C": [
+          {
+            "type": "choice",
+            "prompt": "Employees are allowed to use this kitchen. They ___ make tea here.",
+            "options": ["must not", "cannot", "can"],
+            "answers": ["can"],
+            "explanation": "Can expressa a permissão indicada por are allowed to.",
+            "rule": "can + verbo",
+            "example": "You can use this room.",
+            "id": "u5-p4-C-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "The office opens at eight, so Eva ___ arrive before her first meeting at eight thirty.",
+            "options": ["must to", "has to", "have to"],
+            "answers": ["has to"],
+            "explanation": "Eva é terceira pessoa singular; a obrigação usa has to.",
+            "rule": "he/she + has to + verbo",
+            "example": "He has to start early.",
+            "id": "u5-p4-C-2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-5",
+      "title": "Parte V · Sentence transformation",
+      "topic": "Obrigação, permissão e previsões",
+      "summary": "Have to e must expressam obrigação. Must not indica proibição; do not have to indica ausência de necessidade. Can expressa permissão. Will e might podem prever acontecimentos, sendo might uma possibilidade incerta. Referência: Grammar Focus, unidade 5, página 152 da apostila.",
+      "formula": "must/can/might + verbo • have to + verbo",
+      "examples": [
+        "You must wear a helmet.",
+        "You do not have to work on Sunday."
+      ],
+      "sourceParts": "Parte V • transformação, até 3 palavras • revisão curta, não é a prova integral",
+      "variations": {
+        "A": [
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words.\nIt is necessary for us to wear name badges.\nWe ___ wear name badges.",
+            "answers": ["have to", "must", "need to"],
+            "explanation": "Have to expressa necessidade ou obrigação.",
+            "rule": "have to + verbo",
+            "example": "We have to sign in.",
+            "maxWords": 3,
+            "id": "u5-p5-A-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words.\nIt is not necessary for you to bring lunch.\nYou ___ bring lunch. Use a contraction.",
+            "answers": ["don't have to", "don't need to", "needn't"],
+            "explanation": "Do not have to significa não precisar; a contração mantém o limite de três palavras.",
+            "rule": "do not have to = não precisar",
+            "example": "You do not have to pay.",
+            "maxWords": 3,
+            "id": "u5-p5-A-2"
+          }
+        ],
+        "B": [
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words.\nYou are not allowed to use your phone here.\nYou ___ your phone here.",
+            "answers": [
+              "must not use",
+              "cannot use",
+              "can't use",
+              "mustn't use",
+              "may not use"
+            ],
+            "explanation": "Must not expressa a proibição.",
+            "rule": "must not + verbo",
+            "example": "You must not smoke.",
+            "maxWords": 3,
+            "id": "u5-p5-B-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words.\nPerhaps Jo will become a teacher.\nJo ___ a teacher.",
+            "answers": ["might become", "may become", "could become"],
+            "explanation": "Might expressa a mesma possibilidade incerta.",
+            "rule": "might + verbo",
+            "example": "He might become a chef.",
+            "maxWords": 3,
+            "id": "u5-p5-B-2"
+          }
+        ],
+        "C": [
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words.\nEmployees are allowed to park here.\nEmployees ___ here.",
+            "answers": ["can park", "may park"],
+            "explanation": "Can expressa permissão.",
+            "rule": "can + verbo",
+            "example": "You can park outside.",
+            "maxWords": 3,
+            "id": "u5-p5-C-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words.\nIt is necessary for Dan to work tonight.\nDan ___ tonight.",
+            "answers": ["has to work", "must work", "needs to work"],
+            "explanation": "Dan é terceira pessoa singular: has to.",
+            "rule": "he/she + has to + verbo",
+            "example": "She has to work.",
+            "maxWords": 3,
+            "id": "u5-p5-C-2"
+          }
+        ]
+      }
+    }
+  ]
+}

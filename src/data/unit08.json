@@ -1,0 +1,437 @@
+{
+  "id": "unit-8",
+  "title": "Unidade 8 · Culture",
+  "description": "Revisão curta de Culture. 5 partes, 3 variações e 2 questões por sessão. Exercícios inéditos baseados nos conteúdos da unidade.",
+  "sections": [
+    {
+      "id": "part-1",
+      "title": "Parte I · Listening",
+      "topic": "Compreensão e respostas em situações do dia a dia",
+      "summary": "Ouça a fala em inglês e escolha a resposta mais adequada. Identifique a intenção: convite, pedido, pergunta ou comentário. A voz é sintética, gerada pelo navegador.",
+      "formula": "intenção + contexto → resposta adequada",
+      "examples": [
+        "What did you think of the exhibition?",
+        "The photographs were amazing."
+      ],
+      "sourceParts": "Parte I • resposta a falas • revisão curta, não é a prova integral",
+      "variations": {
+        "A": [
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "What did you think of the exhibition?",
+            "options": [
+              "The photographs were amazing.",
+              "It is at half past six.",
+              "I have lived here for a year."
+            ],
+            "answers": ["The photographs were amazing."],
+            "explanation": "A pergunta pede uma opinião sobre a exposição.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "What did you think of the exhibition? — The photographs were amazing.",
+            "id": "u8-p1-A-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "How long have you played the violin?",
+            "options": [
+              "At the music shop.",
+              "Because it was closed.",
+              "For about five years."
+            ],
+            "answers": ["For about five years."],
+            "explanation": "How long pede duração; for five years informa essa duração.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "How long have you played the violin? — For about five years.",
+            "id": "u8-p1-A-2"
+          }
+        ],
+        "B": [
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "Who was this novel written by?",
+            "options": [
+              "I read it in two days.",
+              "It was written by a young local author.",
+              "It is on the top shelf."
+            ],
+            "answers": ["It was written by a young local author."],
+            "explanation": "A pergunta na passiva pede a pessoa responsável pela obra.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "Who was this novel written by? — It was written by a young local author.",
+            "id": "u8-p1-B-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "Would you recommend that film?",
+            "options": [
+              "Yes, especially if you like comedies.",
+              "No, it was at the station.",
+              "I have two tickets in my bag."
+            ],
+            "answers": ["Yes, especially if you like comedies."],
+            "explanation": "Recommend pede uma recomendação; a resposta indica para quem o filme é adequado.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "Would you recommend that film? — Yes, especially if you like comedies.",
+            "id": "u8-p1-B-2"
+          }
+        ],
+        "C": [
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "Are there any seats left for tonight?",
+            "options": [
+              "The music was beautiful.",
+              "I have been here since noon.",
+              "Yes, a few near the back."
+            ],
+            "answers": ["Yes, a few near the back."],
+            "explanation": "A pessoa pergunta sobre disponibilidade de assentos.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "Are there any seats left for tonight? — Yes, a few near the back.",
+            "id": "u8-p1-C-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "Did your team win yesterday?",
+            "options": [
+              "I go swimming every Monday.",
+              "Yes, by three goals to one.",
+              "It was painted in Italy."
+            ],
+            "answers": ["Yes, by three goals to one."],
+            "explanation": "A resposta confirma o resultado da partida e informa o placar.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "Did your team win yesterday? — Yes, by three goals to one.",
+            "id": "u8-p1-C-2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-2",
+      "title": "Parte II · Vocabulary",
+      "topic": "Vocabulário: Culture",
+      "summary": "Use o contexto para identificar o significado. Na parte de completar, escreva a palavra ou expressão inteira, mantendo a letra inicial indicada.",
+      "formula": "contexto → significado → forma correta",
+      "examples": [
+        "The audience clapped loudly at the end of the play.",
+        "She wrote a long fictional story: her first novel."
+      ],
+      "sourceParts": "Parte II • múltipla escolha • revisão curta, não é a prova integral",
+      "variations": {
+        "A": [
+          {
+            "type": "choice",
+            "prompt": "The ___ clapped loudly at the end of the play.",
+            "options": ["audience", "scenery", "stage"],
+            "answers": ["audience"],
+            "explanation": "Neste contexto, “audience” significa público de uma apresentação. The audience clapped loudly at the end of the play.",
+            "rule": "audience: público de uma apresentação. Observe a posição e o significado no contexto.",
+            "example": "The singer thanked the audience for coming to the concert.",
+            "id": "u8-p2-A-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "She wrote a long fictional story: her first ___.",
+            "options": ["portrait", "sculpture", "novel"],
+            "answers": ["novel"],
+            "explanation": "Neste contexto, “novel” significa romance, obra de ficção. She wrote a long fictional story: her first novel.",
+            "rule": "novel: romance, obra de ficção. Observe a posição e o significado no contexto.",
+            "example": "I am reading a detective novel with twenty chapters.",
+            "id": "u8-p2-A-2"
+          }
+        ],
+        "B": [
+          {
+            "type": "choice",
+            "prompt": "The artist painted a ___ of her grandmother.",
+            "options": ["melody", "portrait", "stadium"],
+            "answers": ["portrait"],
+            "explanation": "Neste contexto, “portrait” significa retrato. The artist painted a portrait of her grandmother.",
+            "rule": "portrait: retrato. Observe a posição e o significado no contexto.",
+            "example": "This portrait shows the face of a famous scientist.",
+            "id": "u8-p2-B-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "The actors walked onto the ___ before the play began.",
+            "options": ["stage", "screen", "pitch"],
+            "answers": ["stage"],
+            "explanation": "Neste contexto, “stage” significa palco. The actors walked onto the stage before the play began.",
+            "rule": "stage: palco. Observe a posição e o significado no contexto.",
+            "example": "The musicians performed on a small stage.",
+            "id": "u8-p2-B-2"
+          }
+        ],
+        "C": [
+          {
+            "type": "choice",
+            "prompt": "The football ___ planned the team training.",
+            "options": ["audience", "referee", "coach"],
+            "answers": ["coach"],
+            "explanation": "Neste contexto, “coach” significa treinador. The football coach planned the team training.",
+            "rule": "coach: treinador. Observe a posição e o significado no contexto.",
+            "example": "Our basketball coach teaches us new techniques every week.",
+            "id": "u8-p2-C-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "The ___ stopped the match after a foul.",
+            "options": ["coach", "referee", "spectator"],
+            "answers": ["referee"],
+            "explanation": "Neste contexto, “referee” significa árbitro. The referee stopped the match after a foul.",
+            "rule": "referee: árbitro. Observe a posição e o significado no contexto.",
+            "example": "The referee showed the player a yellow card.",
+            "id": "u8-p2-C-2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-3",
+      "title": "Parte III · Word completion",
+      "topic": "Vocabulário: Culture",
+      "summary": "Use o contexto para identificar o significado. Na parte de completar, escreva a palavra ou expressão inteira, mantendo a letra inicial indicada.",
+      "formula": "contexto → significado → forma correta",
+      "examples": [
+        "The audience clapped loudly at the end of the play.",
+        "She wrote a long fictional story: her first novel."
+      ],
+      "sourceParts": "Parte III • completar palavras • revisão curta, não é a prova integral",
+      "variations": {
+        "A": [
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"a\".\nThe singer thanked the ___ for coming to the concert.\na_______",
+            "answers": ["audience"],
+            "explanation": "A resposta é “audience” (público de uma apresentação). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "audience: público de uma apresentação. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "The audience clapped loudly at the end of the play.",
+            "id": "u8-p3-A-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"n\".\nI am reading a detective ___ with twenty chapters.\nn____",
+            "answers": ["novel"],
+            "explanation": "A resposta é “novel” (romance, obra de ficção). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "novel: romance, obra de ficção. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "She wrote a long fictional story: her first novel.",
+            "id": "u8-p3-A-2"
+          }
+        ],
+        "B": [
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"p\".\nThis ___ shows the face of a famous scientist.\np_______",
+            "answers": ["portrait", "painting"],
+            "explanation": "Portrait (retrato) é a resposta específica para uma imagem que mostra o rosto de alguém. Painting (pintura) também se encaixa neste contexto, tem oito letras e começa com p; por isso ambas são aceitas.",
+            "rule": "portrait: retrato. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "The artist painted a portrait of her grandmother.",
+            "id": "u8-p3-B-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"s\".\nThe musicians performed on a small ___.\ns____",
+            "answers": ["stage"],
+            "explanation": "A resposta é “stage” (palco). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "stage: palco. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "The actors walked onto the stage before the play began.",
+            "id": "u8-p3-B-2"
+          }
+        ],
+        "C": [
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"c\".\nOur basketball ___ teaches us new techniques every week.\nc____",
+            "answers": ["coach"],
+            "explanation": "A resposta é “coach” (treinador). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "coach: treinador. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "The football coach planned the team training.",
+            "id": "u8-p3-C-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"r\".\nThe ___ showed the player a yellow card.\nr______",
+            "answers": ["referee"],
+            "explanation": "A resposta é “referee” (árbitro). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "referee: árbitro. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "The referee stopped the match after a foul.",
+            "id": "u8-p3-C-2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-4",
+      "title": "Parte IV · Grammar",
+      "topic": "Voz passiva e present perfect com for/since",
+      "summary": "Na passiva, o foco é o objeto ou pessoa que recebe a ação: be + particípio. Use am/is/are no presente e was/were no passado. Present perfect com for indica duração; since indica o ponto inicial de uma situação que continua. Referência: Grammar Focus, unidade 8, página 158 da apostila.",
+      "formula": "be + particípio • for + duração • since + início",
+      "examples": [
+        "The paintings were sold last year.",
+        "I have played tennis for six years."
+      ],
+      "sourceParts": "Parte IV • gramática em contexto • revisão curta, não é a prova integral",
+      "variations": {
+        "A": [
+          {
+            "type": "choice",
+            "prompt": "Thousands of tickets ___ online every week.",
+            "options": ["are sold", "sold", "is sold"],
+            "answers": ["are sold"],
+            "explanation": "Tickets recebe a ação de vender e é plural: are sold.",
+            "rule": "are + particípio",
+            "example": "These books are sold worldwide.",
+            "id": "u8-p4-A-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "This bridge ___ in 1920.",
+            "options": ["is build", "built", "was built"],
+            "answers": ["was built"],
+            "explanation": "A ponte recebe a ação no passado; build tem particípio built.",
+            "rule": "was/were + particípio",
+            "example": "The house was built in 1980.",
+            "id": "u8-p4-A-2"
+          }
+        ],
+        "B": [
+          {
+            "type": "choice",
+            "prompt": "I have been in the drama club ___ September.",
+            "options": ["during of", "since", "for"],
+            "answers": ["since"],
+            "explanation": "September é o ponto inicial, portanto usamos since.",
+            "rule": "since + início",
+            "example": "She has worked here since May.",
+            "id": "u8-p4-B-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "Ben has played tennis ___ three years.",
+            "options": ["for", "since", "ago"],
+            "answers": ["for"],
+            "explanation": "Three years é um período de duração; usamos for.",
+            "rule": "for + duração",
+            "example": "I have lived here for a year.",
+            "id": "u8-p4-B-2"
+          }
+        ],
+        "C": [
+          {
+            "type": "choice",
+            "prompt": "The two paintings ___ stolen last night.",
+            "options": ["was", "are", "were"],
+            "answers": ["were"],
+            "explanation": "Last night pede passado e paintings é plural: were stolen.",
+            "rule": "were + particípio",
+            "example": "The windows were broken.",
+            "id": "u8-p4-C-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "This song ___ by a local musician every evening.",
+            "options": ["was perform", "is performed", "performs"],
+            "answers": ["is performed"],
+            "explanation": "A música recebe a ação habitual: passiva no presente.",
+            "rule": "is + particípio",
+            "example": "The play is performed every Friday.",
+            "id": "u8-p4-C-2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-5",
+      "title": "Parte V · Sentence transformation",
+      "topic": "Voz passiva e present perfect com for/since",
+      "summary": "Na passiva, o foco é o objeto ou pessoa que recebe a ação: be + particípio. Use am/is/are no presente e was/were no passado. Present perfect com for indica duração; since indica o ponto inicial de uma situação que continua. Referência: Grammar Focus, unidade 8, página 158 da apostila.",
+      "formula": "be + particípio • for + duração • since + início",
+      "examples": [
+        "The paintings were sold last year.",
+        "I have played tennis for six years."
+      ],
+      "sourceParts": "Parte V • transformação, até 3 palavras • revisão curta, não é a prova integral",
+      "variations": {
+        "A": [
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words. Use the word GROWN without changing it.\nPeople grow these flowers in warm countries.\nThese flowers ___ in warm countries.",
+            "answers": ["are grown"],
+            "explanation": "O objeto plural flowers vira sujeito da passiva no presente.",
+            "rule": "are + particípio",
+            "example": "These trees are grown locally.",
+            "maxWords": 3,
+            "requiredWord": "grown",
+            "id": "u8-p5-A-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words. Use the word PAINTED without changing it.\nA local artist painted this picture in 2004.\nThis picture ___ by a local artist in 2004.",
+            "answers": ["was painted"],
+            "explanation": "A ação aconteceu em 2004: passiva no passado singular.",
+            "rule": "was + particípio",
+            "example": "The portrait was painted in Paris.",
+            "maxWords": 3,
+            "requiredWord": "painted",
+            "id": "u8-p5-A-2"
+          }
+        ],
+        "B": [
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words. Use the word FOR without changing it.\nI joined the club two years ago and I am still a member.\nI have been a member ___ two years.",
+            "answers": ["for"],
+            "explanation": "For introduz o período de duração.",
+            "rule": "present perfect + for + período",
+            "example": "I have been here for a month.",
+            "maxWords": 3,
+            "requiredWord": "for",
+            "id": "u8-p5-B-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words. Use the word SINCE without changing it.\nLena started playing tennis in 2018 and still plays it.\nLena has played tennis ___ 2018.",
+            "answers": ["since"],
+            "explanation": "Since introduz a data em que a atividade começou.",
+            "rule": "present perfect + since + início",
+            "example": "He has played since 2020.",
+            "maxWords": 3,
+            "requiredWord": "since",
+            "id": "u8-p5-B-2"
+          }
+        ],
+        "C": [
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words. Use the word MADE without changing it.\nThey make these instruments by hand.\nThese instruments ___ by hand.",
+            "answers": ["are made"],
+            "explanation": "Make vira made na passiva; instruments exige are.",
+            "rule": "are + particípio",
+            "example": "These shoes are made by hand.",
+            "maxWords": 3,
+            "requiredWord": "made",
+            "id": "u8-p5-C-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words. Use the word STOLEN without changing it.\nSomeone stole the medals yesterday.\nThe medals ___ yesterday.",
+            "answers": ["were stolen"],
+            "explanation": "O sujeito plural medals recebe uma ação no passado.",
+            "rule": "were + particípio",
+            "example": "The bikes were stolen.",
+            "maxWords": 3,
+            "requiredWord": "stolen",
+            "id": "u8-p5-C-2"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,435 @@
+{
+  "id": "unit-9",
+  "title": "Unidade 9 · Achievements",
+  "description": "Revisão curta de Achievements. 5 partes, 3 variações e 2 questões por sessão. Exercícios inéditos baseados nos conteúdos da unidade.",
+  "sections": [
+    {
+      "id": "part-1",
+      "title": "Parte I · Listening",
+      "topic": "Compreensão e respostas em situações do dia a dia",
+      "summary": "Ouça a fala em inglês e escolha a resposta mais adequada. Identifique a intenção: convite, pedido, pergunta ou comentário. A voz é sintética, gerada pelo navegador.",
+      "formula": "intenção + contexto → resposta adequada",
+      "examples": [
+        "I passed my final exam!",
+        "Congratulations! You worked really hard."
+      ],
+      "sourceParts": "Parte I • resposta a falas • revisão curta, não é a prova integral",
+      "variations": {
+        "A": [
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "I passed my final exam!",
+            "options": [
+              "Congratulations! You worked really hard.",
+              "It leaves from platform three.",
+              "You must not use that door."
+            ],
+            "answers": ["Congratulations! You worked really hard."],
+            "explanation": "A pessoa anuncia uma conquista; congratulations reconhece o sucesso.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "I passed my final exam! — Congratulations! You worked really hard.",
+            "id": "u9-p1-A-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "What will you do if you get the scholarship?",
+            "options": [
+              "I got it at the bookshop.",
+              "There are two in my bag.",
+              "I will study abroad for a year."
+            ],
+            "answers": ["I will study abroad for a year."],
+            "explanation": "A pergunta condicional pede um plano dependente de conseguir a bolsa.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "What will you do if you get the scholarship? — I will study abroad for a year.",
+            "id": "u9-p1-A-2"
+          }
+        ],
+        "B": [
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "Have you decided which course to take?",
+            "options": [
+              "It is on the third floor.",
+              "Yes, I have chosen engineering.",
+              "No, the bus is late."
+            ],
+            "answers": ["Yes, I have chosen engineering."],
+            "explanation": "A resposta informa a decisão sobre o curso.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "Have you decided which course to take? — Yes, I have chosen engineering.",
+            "id": "u9-p1-B-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "Would you mind helping me with this exercise?",
+            "options": [
+              "Not at all. Let us look at it together.",
+              "Yes, the library opens at nine.",
+              "I was born in June."
+            ],
+            "answers": ["Not at all. Let us look at it together."],
+            "explanation": "Not at all aceita educadamente o pedido de ajuda.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "Would you mind helping me with this exercise? — Not at all. Let us look at it together.",
+            "id": "u9-p1-B-2"
+          }
+        ],
+        "C": [
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "I find it hard to remember new words.",
+            "options": [
+              "It is a wonderful painting.",
+              "I have been here since Monday.",
+              "Try using them in short sentences."
+            ],
+            "answers": ["Try using them in short sentences."],
+            "explanation": "O conselho é pertinente à dificuldade de memorizar vocabulário.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "I find it hard to remember new words. — Try using them in short sentences.",
+            "id": "u9-p1-C-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "When is the deadline for the essay?",
+            "options": [
+              "It was written by my teacher.",
+              "Friday at five in the afternoon.",
+              "I want to become a vet."
+            ],
+            "answers": ["Friday at five in the afternoon."],
+            "explanation": "Deadline é prazo; a resposta fornece dia e horário.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "When is the deadline for the essay? — Friday at five in the afternoon.",
+            "id": "u9-p1-C-2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-2",
+      "title": "Parte II · Vocabulary",
+      "topic": "Vocabulário: Achievements",
+      "summary": "Use o contexto para identificar o significado. Na parte de completar, escreva a palavra ou expressão inteira, mantendo a letra inicial indicada.",
+      "formula": "contexto → significado → forma correta",
+      "examples": [
+        "After three years at university, she received her degree.",
+        "I am taking a ten-week English course at the college."
+      ],
+      "sourceParts": "Parte II • múltipla escolha • revisão curta, não é a prova integral",
+      "variations": {
+        "A": [
+          {
+            "type": "choice",
+            "prompt": "After three years at university, she received her ___.",
+            "options": ["degree", "receipt", "ticket"],
+            "answers": ["degree"],
+            "explanation": "Neste contexto, “degree” significa diploma de graduação. After three years at university, she received her degree.",
+            "rule": "degree: diploma de graduação. Observe a posição e o significado no contexto.",
+            "example": "He has a university degree in biology.",
+            "id": "u9-p2-A-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "I am taking a ten-week English ___ at the college.",
+            "options": ["journey", "match", "course"],
+            "answers": ["course"],
+            "explanation": "Neste contexto, “course” significa curso. I am taking a ten-week English course at the college.",
+            "rule": "course: curso. Observe a posição e o significado no contexto.",
+            "example": "The photography course includes six evening classes.",
+            "id": "u9-p2-A-2"
+          }
+        ],
+        "B": [
+          {
+            "type": "choice",
+            "prompt": "History was my favourite school ___.",
+            "options": ["salary", "subject", "uniform"],
+            "answers": ["subject"],
+            "explanation": "Neste contexto, “subject” significa disciplina escolar. History was my favourite school subject.",
+            "rule": "subject: disciplina escolar. Observe a posição e o significado no contexto.",
+            "example": "Maths is a subject that uses numbers and formulas.",
+            "id": "u9-p2-B-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "I need to ___ my notes before the exam.",
+            "options": ["revise", "retire", "borrow"],
+            "answers": ["revise"],
+            "explanation": "Neste contexto, “revise” significa revisar conteúdo para prova. I need to revise my notes before the exam.",
+            "rule": "revise: revisar conteúdo para prova. Observe a posição e o significado no contexto.",
+            "example": "We will revise the grammar we studied this term.",
+            "id": "u9-p2-B-2"
+          }
+        ],
+        "C": [
+          {
+            "type": "choice",
+            "prompt": "You need at least 60 percent to ___ the exam.",
+            "options": ["miss", "fail", "pass"],
+            "answers": ["pass"],
+            "explanation": "Neste contexto, “pass” significa passar em uma prova. You need at least 60 percent to pass the exam.",
+            "rule": "pass: passar em uma prova. Observe a posição e o significado no contexto.",
+            "example": "If I study hard, I hope to pass my driving test.",
+            "id": "u9-p2-C-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "The job requires a teaching ___.",
+            "options": ["destination", "qualification", "invitation"],
+            "answers": ["qualification"],
+            "explanation": "Neste contexto, “qualification” significa qualificação formal. The job requires a teaching qualification.",
+            "rule": "qualification: qualificação formal. Observe a posição e o significado no contexto.",
+            "example": "She completed the training and gained a professional qualification.",
+            "id": "u9-p2-C-2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-3",
+      "title": "Parte III · Word completion",
+      "topic": "Vocabulário: Achievements",
+      "summary": "Use o contexto para identificar o significado. Na parte de completar, escreva a palavra ou expressão inteira, mantendo a letra inicial indicada.",
+      "formula": "contexto → significado → forma correta",
+      "examples": [
+        "After three years at university, she received her degree.",
+        "I am taking a ten-week English course at the college."
+      ],
+      "sourceParts": "Parte III • completar palavras • revisão curta, não é a prova integral",
+      "variations": {
+        "A": [
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"d\".\nHe has a university ___ in biology.\nd_____",
+            "answers": ["degree"],
+            "explanation": "A resposta é “degree” (diploma de graduação). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "degree: diploma de graduação. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "After three years at university, she received her degree.",
+            "id": "u9-p3-A-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"c\".\nThe photography ___ includes six evening classes.\nc_____",
+            "answers": ["course"],
+            "explanation": "A resposta é “course” (curso). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "course: curso. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "I am taking a ten-week English course at the college.",
+            "id": "u9-p3-A-2"
+          }
+        ],
+        "B": [
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"s\".\nMaths is a ___ that uses numbers and formulas.\ns______",
+            "answers": ["subject"],
+            "explanation": "A resposta é “subject” (disciplina escolar). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "subject: disciplina escolar. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "History was my favourite school subject.",
+            "id": "u9-p3-B-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"r\".\nWe will ___ the grammar we studied this term.\nr_____",
+            "answers": ["revise", "review"],
+            "explanation": "Revise e review significam revisar o conteúdo estudado neste contexto. Ambas têm seis letras e começam com r; revise é especialmente comum no inglês britânico ao falar de preparação para provas.",
+            "rule": "revise: revisar conteúdo para prova. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "I need to revise my notes before the exam.",
+            "id": "u9-p3-B-2"
+          }
+        ],
+        "C": [
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"p\".\nIf I study hard, I hope to ___ my driving test.\np___",
+            "answers": ["pass"],
+            "explanation": "A resposta é “pass” (passar em uma prova). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "pass: passar em uma prova. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "You need at least 60 percent to pass the exam.",
+            "id": "u9-p3-C-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"q\".\nShe completed the training and gained a professional ___.\nq____________",
+            "answers": ["qualification"],
+            "explanation": "A resposta é “qualification” (qualificação formal). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "qualification: qualificação formal. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "The job requires a teaching qualification.",
+            "id": "u9-p3-C-2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-4",
+      "title": "Parte IV · Grammar",
+      "topic": "First conditional e padrões verbais",
+      "summary": "O first conditional trata de possibilidades reais no futuro: if + presente, will + verbo. O verbo que vem depois de outro depende do primeiro: want, hope e decide costumam pedir to + verbo; enjoy, avoid e finish pedem -ing. Referência: Grammar Focus, unidade 9, página 160 da apostila.",
+      "formula": "if + present simple, will + verbo • enjoy + -ing • decide + to",
+      "examples": [
+        "If I pass, I will celebrate.",
+        "I enjoy learning languages."
+      ],
+      "sourceParts": "Parte IV • gramática em contexto • revisão curta, não é a prova integral",
+      "variations": {
+        "A": [
+          {
+            "type": "choice",
+            "prompt": "If I ___ the exam, I will apply for the course.",
+            "options": ["pass", "will pass", "passed"],
+            "answers": ["pass"],
+            "explanation": "Na oração com if do first conditional usamos presente, não will.",
+            "rule": "if + present, will + verbo",
+            "example": "If she passes, she will celebrate.",
+            "id": "u9-p4-A-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "If it rains tomorrow, we ___ indoors.",
+            "options": ["studied", "would studied", "will study"],
+            "answers": ["will study"],
+            "explanation": "A consequência futura de uma condição real usa will + verbo.",
+            "rule": "if + present, will + verbo",
+            "example": "If it rains, I will stay home.",
+            "id": "u9-p4-A-2"
+          }
+        ],
+        "B": [
+          {
+            "type": "choice",
+            "prompt": "I enjoy ___ new languages.",
+            "options": ["learn", "learning", "to learn"],
+            "answers": ["learning"],
+            "explanation": "Enjoy é seguido de verbo em -ing.",
+            "rule": "enjoy + -ing",
+            "example": "She enjoys reading.",
+            "id": "u9-p4-B-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "They have decided ___ an evening course.",
+            "options": ["to take", "taking", "take"],
+            "answers": ["to take"],
+            "explanation": "Decide é seguido de to-infinitive.",
+            "rule": "decide + to + verbo",
+            "example": "We decided to study.",
+            "id": "u9-p4-B-2"
+          }
+        ],
+        "C": [
+          {
+            "type": "choice",
+            "prompt": "Please avoid ___ the same mistake in your next essay.",
+            "options": ["to make", "make", "making"],
+            "answers": ["making"],
+            "explanation": "Avoid é seguido de -ing.",
+            "rule": "avoid + -ing",
+            "example": "Avoid arriving late.",
+            "id": "u9-p4-C-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "I hope ___ the final next month.",
+            "options": ["win", "to win", "winning"],
+            "answers": ["to win"],
+            "explanation": "Hope exige to-infinitive quando seguido de outro verbo nesta construção.",
+            "rule": "hope + to + verbo",
+            "example": "I hope to pass.",
+            "id": "u9-p4-C-2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-5",
+      "title": "Parte V · Sentence transformation",
+      "topic": "First conditional e padrões verbais",
+      "summary": "O first conditional trata de possibilidades reais no futuro: if + presente, will + verbo. O verbo que vem depois de outro depende do primeiro: want, hope e decide costumam pedir to + verbo; enjoy, avoid e finish pedem -ing. Referência: Grammar Focus, unidade 9, página 160 da apostila.",
+      "formula": "if + present simple, will + verbo • enjoy + -ing • decide + to",
+      "examples": [
+        "If I pass, I will celebrate.",
+        "I enjoy learning languages."
+      ],
+      "sourceParts": "Parte V • transformação, até 3 palavras • revisão curta, não é a prova integral",
+      "variations": {
+        "A": [
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words. Use the word STUDY without changing it.\nStudy hard and you will improve.\nIf you ___, you will improve.",
+            "answers": ["study hard"],
+            "explanation": "A condição real usa presente depois de if.",
+            "rule": "if + presente, will + verbo",
+            "example": "If you practise, you will improve.",
+            "maxWords": 3,
+            "requiredWord": "study",
+            "id": "u9-p5-A-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words. Use the word STUDY without changing it.\nStudying medicine is what I want to do.\nI want ___ medicine.",
+            "answers": ["to study"],
+            "explanation": "Want é seguido de to-infinitive.",
+            "rule": "want + to + verbo",
+            "example": "She wants to learn.",
+            "maxWords": 3,
+            "requiredWord": "study",
+            "id": "u9-p5-A-2"
+          }
+        ],
+        "B": [
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words. Use the word READING without changing it.\nReading about science is something I enjoy.\nI enjoy ___ science.",
+            "answers": ["reading about"],
+            "explanation": "Depois de enjoy usamos -ing.",
+            "rule": "enjoy + -ing",
+            "example": "I enjoy studying history.",
+            "maxWords": 3,
+            "requiredWord": "reading",
+            "id": "u9-p5-B-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words. Use the word JOIN without changing it.\nThey made a decision to join the club.\nThey decided ___ the club.",
+            "answers": ["to join"],
+            "explanation": "Decide pede to + verbo.",
+            "rule": "decide + to + verbo",
+            "example": "He decided to apply.",
+            "maxWords": 3,
+            "requiredWord": "join",
+            "id": "u9-p5-B-2"
+          }
+        ],
+        "C": [
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words.\nYou will not pass without doing some revision.\nIf you do not revise, you ___ .",
+            "answers": ["will not pass", "won't pass"],
+            "explanation": "A consequência negativa usa will not + verbo.",
+            "rule": "if + presente, will not + verbo",
+            "example": "If you leave late, you will not arrive on time.",
+            "maxWords": 3,
+            "id": "u9-p5-C-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words.\nShe completed the essay before dinner.\nShe finished ___ before dinner.",
+            "answers": ["the essay", "writing the essay"],
+            "explanation": "Finish pode ter um substantivo como objeto; o sentido é completar o texto.",
+            "rule": "finish + substantivo ou -ing",
+            "example": "She finished writing the essay.",
+            "maxWords": 3,
+            "id": "u9-p5-C-2"
+          }
+        ]
+      }
+    }
+  ]
+}

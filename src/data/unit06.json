@@ -1,0 +1,425 @@
+{
+  "id": "unit-6",
+  "title": "Unidade 6 · Problems and Advice",
+  "description": "Revisão curta de Problems and Advice. 5 partes, 3 variações e 2 questões por sessão. Exercícios inéditos baseados nos conteúdos da unidade.",
+  "sections": [
+    {
+      "id": "part-1",
+      "title": "Parte I · Listening",
+      "topic": "Compreensão e respostas em situações do dia a dia",
+      "summary": "Ouça a fala em inglês e escolha a resposta mais adequada. Identifique a intenção: convite, pedido, pergunta ou comentário. A voz é sintética, gerada pelo navegador.",
+      "formula": "intenção + contexto → resposta adequada",
+      "examples": [
+        "I have a headache. What should I do?",
+        "You should rest in a quiet room."
+      ],
+      "sourceParts": "Parte I • resposta a falas • revisão curta, não é a prova integral",
+      "variations": {
+        "A": [
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "I have a headache. What should I do?",
+            "options": [
+              "You should rest in a quiet room.",
+              "It costs twenty pounds.",
+              "I have already booked a table."
+            ],
+            "answers": ["You should rest in a quiet room."],
+            "explanation": "A pergunta pede conselho; should apresenta uma sugestão.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "I have a headache. What should I do? — You should rest in a quiet room.",
+            "id": "u6-p1-A-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "I am worried about my presentation.",
+            "options": [
+              "Yes, the train has left.",
+              "I work near the library.",
+              "Practise it with a friend first."
+            ],
+            "answers": ["Practise it with a friend first."],
+            "explanation": "Praticar a apresentação é um conselho pertinente à preocupação.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "I am worried about my presentation. — Practise it with a friend first.",
+            "id": "u6-p1-A-2"
+          }
+        ],
+        "B": [
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "Could you explain how this machine works?",
+            "options": [
+              "We are meeting at six.",
+              "Certainly. First, press this green button.",
+              "I felt disappointed yesterday."
+            ],
+            "answers": ["Certainly. First, press this green button."],
+            "explanation": "First introduz a primeira etapa de uma instrução.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "Could you explain how this machine works? — Certainly. First, press this green button.",
+            "id": "u6-p1-B-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "I did not pass the driving test.",
+            "options": [
+              "I am sorry to hear that.",
+              "You are welcome to borrow it.",
+              "It is next to the post office."
+            ],
+            "answers": ["I am sorry to hear that."],
+            "explanation": "A pessoa relata uma decepção; a resposta demonstra solidariedade.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "I did not pass the driving test. — I am sorry to hear that.",
+            "id": "u6-p1-B-2"
+          }
+        ],
+        "C": [
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "Is it difficult to learn this program?",
+            "options": [
+              "I arrived at ten o'clock.",
+              "There are three on the shelf.",
+              "No, it is quite easy once you practise."
+            ],
+            "answers": ["No, it is quite easy once you practise."],
+            "explanation": "A resposta avalia a dificuldade de aprender o programa.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "Is it difficult to learn this program? — No, it is quite easy once you practise.",
+            "id": "u6-p1-C-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "I feel nervous before every exam.",
+            "options": [
+              "Yes, I have a receipt.",
+              "Try taking a few slow breaths.",
+              "It will be on platform two."
+            ],
+            "answers": ["Try taking a few slow breaths."],
+            "explanation": "A sugestão responde ao sentimento de nervosismo.",
+            "rule": "Responda à intenção comunicativa e ao contexto da fala, não apenas a uma palavra isolada.",
+            "example": "I feel nervous before every exam. — Try taking a few slow breaths.",
+            "id": "u6-p1-C-2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-2",
+      "title": "Parte II · Vocabulary",
+      "topic": "Vocabulário: Problems and Advice",
+      "summary": "Use o contexto para identificar o significado. Na parte de completar, escreva a palavra ou expressão inteira, mantendo a letra inicial indicada.",
+      "formula": "contexto → significado → forma correta",
+      "examples": [
+        "There was nothing to do, so I felt bored.",
+        "The film had no interesting scenes. It was boring."
+      ],
+      "sourceParts": "Parte II • múltipla escolha • revisão curta, não é a prova integral",
+      "variations": {
+        "A": [
+          {
+            "type": "choice",
+            "prompt": "There was nothing to do, so I felt ___.",
+            "options": ["bored", "boring", "bore"],
+            "answers": ["bored"],
+            "explanation": "Neste contexto, “bored” significa entediado, sentimento de alguém. There was nothing to do, so I felt bored.",
+            "rule": "bored: entediado, sentimento de alguém. Observe a posição e o significado no contexto.",
+            "example": "The children were bored during the long wait.",
+            "id": "u6-p2-A-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "The film had no interesting scenes. It was ___.",
+            "options": ["bored", "bore", "boring"],
+            "answers": ["boring"],
+            "explanation": "Neste contexto, “boring” significa entediante, algo que causa tédio. The film had no interesting scenes. It was boring.",
+            "rule": "boring: entediante, algo que causa tédio. Observe a posição e o significado no contexto.",
+            "example": "I stopped reading because the story was boring.",
+            "id": "u6-p2-A-2"
+          }
+        ],
+        "B": [
+          {
+            "type": "choice",
+            "prompt": "My dog is missing and I feel very ___.",
+            "options": ["worry", "worried", "worrying"],
+            "answers": ["worried"],
+            "explanation": "Neste contexto, “worried” significa preocupado. My dog is missing and I feel very worried.",
+            "rule": "worried: preocupado. Observe a posição e o significado no contexto.",
+            "example": "She was worried because her son was late.",
+            "id": "u6-p2-B-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "The match was fast and full of surprises. It was ___.",
+            "options": ["exciting", "excited", "excite"],
+            "answers": ["exciting"],
+            "explanation": "Neste contexto, “exciting” significa empolgante. The match was fast and full of surprises. It was exciting.",
+            "rule": "exciting: empolgante. Observe a posição e o significado no contexto.",
+            "example": "The last few minutes of the race were really exciting.",
+            "id": "u6-p2-B-2"
+          }
+        ],
+        "C": [
+          {
+            "type": "choice",
+            "prompt": "We were ___ when the concert was cancelled.",
+            "options": ["disappointing", "disappoint", "disappointed"],
+            "answers": ["disappointed"],
+            "explanation": "Neste contexto, “disappointed” significa decepcionado. We were disappointed when the concert was cancelled.",
+            "rule": "disappointed: decepcionado. Observe a posição e o significado no contexto.",
+            "example": "He felt disappointed after losing the final.",
+            "id": "u6-p2-C-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "After a quiet weekend, I felt calm and ___.",
+            "options": ["relax", "relaxed", "relaxing"],
+            "answers": ["relaxed"],
+            "explanation": "Neste contexto, “relaxed” significa relaxado. After a quiet weekend, I felt calm and relaxed.",
+            "rule": "relaxed: relaxado. Observe a posição e o significado no contexto.",
+            "example": "The massage helped me feel relaxed.",
+            "id": "u6-p2-C-2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-3",
+      "title": "Parte III · Word completion",
+      "topic": "Vocabulário: Problems and Advice",
+      "summary": "Use o contexto para identificar o significado. Na parte de completar, escreva a palavra ou expressão inteira, mantendo a letra inicial indicada.",
+      "formula": "contexto → significado → forma correta",
+      "examples": [
+        "There was nothing to do, so I felt bored.",
+        "The film had no interesting scenes. It was boring."
+      ],
+      "sourceParts": "Parte III • completar palavras • revisão curta, não é a prova integral",
+      "variations": {
+        "A": [
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"b\".\nThe children were ___ during the long wait.\nb____",
+            "answers": ["bored"],
+            "explanation": "A resposta é “bored” (entediado, sentimento de alguém). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "bored: entediado, sentimento de alguém. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "There was nothing to do, so I felt bored.",
+            "id": "u6-p3-A-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"b\".\nI stopped reading because the story was ___.\nb_____",
+            "answers": ["boring"],
+            "explanation": "A resposta é “boring” (entediante, algo que causa tédio). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "boring: entediante, algo que causa tédio. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "The film had no interesting scenes. It was boring.",
+            "id": "u6-p3-A-2"
+          }
+        ],
+        "B": [
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"w\".\nShe was ___ because her son was late.\nw______",
+            "answers": ["worried"],
+            "explanation": "A resposta é “worried” (preocupado). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "worried: preocupado. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "My dog is missing and I feel very worried.",
+            "id": "u6-p3-B-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"e\".\nThe last few minutes of the race were really ___.\ne_______",
+            "answers": ["exciting"],
+            "explanation": "A resposta é “exciting” (empolgante). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "exciting: empolgante. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "The match was fast and full of surprises. It was exciting.",
+            "id": "u6-p3-B-2"
+          }
+        ],
+        "C": [
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"d\".\nHe felt ___ after losing the final.\nd___________",
+            "answers": ["disappointed"],
+            "explanation": "A resposta é “disappointed” (decepcionado). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "disappointed: decepcionado. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "We were disappointed when the concert was cancelled.",
+            "id": "u6-p3-C-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete with the whole word. It starts with \"r\".\nThe massage helped me feel ___.\nr______",
+            "answers": ["relaxed"],
+            "explanation": "A resposta é “relaxed” (relaxado). A letra inicial e o contexto apontam para essa forma.",
+            "rule": "relaxed: relaxado. Escreva a forma completa, incluindo a primeira letra.",
+            "example": "After a quiet weekend, I felt calm and relaxed.",
+            "id": "u6-p3-C-2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-4",
+      "title": "Parte IV · Grammar",
+      "topic": "Conselhos, imperativo e infinitivo com to",
+      "summary": "Should e should not dão conselhos. O imperativo usa o verbo base; o negativo usa do not. To + verbo pode indicar objetivo e aparece após adjetivos como easy ou important. Adjetivos em -ed descrevem sentimentos; em -ing descrevem o que causa o sentimento. Referência: Grammar Focus, unidade 6, página 154 da apostila.",
+      "formula": "should + verbo • do not + verbo • to + verbo",
+      "examples": ["You should get some rest.", "I called to ask for advice."],
+      "sourceParts": "Parte IV • gramática em contexto • revisão curta, não é a prova integral",
+      "variations": {
+        "A": [
+          {
+            "type": "choice",
+            "prompt": "You look exhausted. You ___ go to bed earlier.",
+            "options": ["should", "should to", "are should"],
+            "answers": ["should"],
+            "explanation": "Should é seguido do verbo base, sem to.",
+            "rule": "should + verbo",
+            "example": "You should rest.",
+            "id": "u6-p4-A-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "It is dangerous. ___ touch the hot pan.",
+            "options": ["Not to", "Should no", "Do not"],
+            "answers": ["Do not"],
+            "explanation": "O imperativo negativo usa do not seguido do verbo.",
+            "rule": "Do not + verbo",
+            "example": "Do not run here.",
+            "id": "u6-p4-A-2"
+          }
+        ],
+        "B": [
+          {
+            "type": "choice",
+            "prompt": "I went to the library ___ a quiet place to study.",
+            "options": ["for find", "to find", "finding"],
+            "answers": ["to find"],
+            "explanation": "To + verbo expressa a finalidade da visita.",
+            "rule": "to + verbo para objetivo",
+            "example": "She called to ask a question.",
+            "id": "u6-p4-B-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "It is important ___ the instructions carefully.",
+            "options": ["to read", "read", "for read"],
+            "answers": ["to read"],
+            "explanation": "Após important nesta estrutura usamos to-infinitive.",
+            "rule": "It is + adjetivo + to + verbo",
+            "example": "It is useful to practise.",
+            "id": "u6-p4-B-2"
+          }
+        ],
+        "C": [
+          {
+            "type": "choice",
+            "prompt": "You ___ eat so much sugar if you want healthier teeth.",
+            "options": ["do not should", "should not to", "should not"],
+            "answers": ["should not"],
+            "explanation": "O conselho negativo usa should not + verbo base.",
+            "rule": "should not + verbo",
+            "example": "You should not worry.",
+            "id": "u6-p4-C-1"
+          },
+          {
+            "type": "choice",
+            "prompt": "___ left at the next street, then go straight on.",
+            "options": ["Turning", "Turn", "To turn"],
+            "answers": ["Turn"],
+            "explanation": "Uma instrução direta usa o imperativo, formado pelo verbo base.",
+            "rule": "imperativo: verbo base",
+            "example": "Open the door.",
+            "id": "u6-p4-C-2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-5",
+      "title": "Parte V · Sentence transformation",
+      "topic": "Conselhos, imperativo e infinitivo com to",
+      "summary": "Should e should not dão conselhos. O imperativo usa o verbo base; o negativo usa do not. To + verbo pode indicar objetivo e aparece após adjetivos como easy ou important. Adjetivos em -ed descrevem sentimentos; em -ing descrevem o que causa o sentimento. Referência: Grammar Focus, unidade 6, página 154 da apostila.",
+      "formula": "should + verbo • do not + verbo • to + verbo",
+      "examples": ["You should get some rest.", "I called to ask for advice."],
+      "sourceParts": "Parte V • transformação, até 3 palavras • revisão curta, não é a prova integral",
+      "variations": {
+        "A": [
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words.\nMy advice is to talk to your teacher.\nYou ___ to your teacher.",
+            "answers": ["should talk", "ought to talk"],
+            "explanation": "Should apresenta o conselho sem mudar seu sentido.",
+            "rule": "should + verbo",
+            "example": "You should ask for help.",
+            "maxWords": 3,
+            "id": "u6-p5-A-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words.\nMy advice is not to stay up late.\nYou ___ up late.",
+            "answers": ["should not stay", "shouldn't stay"],
+            "explanation": "Should not expressa conselho negativo.",
+            "rule": "should not + verbo",
+            "example": "You should not rush.",
+            "maxWords": 3,
+            "id": "u6-p5-A-2"
+          }
+        ],
+        "B": [
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words.\nI called because I wanted to ask for help.\nI called ___ for help.",
+            "answers": ["to ask"],
+            "explanation": "To-infinitive apresenta a finalidade da ligação.",
+            "rule": "to + verbo para objetivo",
+            "example": "I came to help.",
+            "maxWords": 3,
+            "id": "u6-p5-B-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words.\nLearning these words is useful.\nIt is useful ___ these words.",
+            "answers": ["to learn"],
+            "explanation": "Após It is useful usamos to-infinitive.",
+            "rule": "It is + adjetivo + to + verbo",
+            "example": "It is good to practise.",
+            "maxWords": 3,
+            "id": "u6-p5-B-2"
+          }
+        ],
+        "C": [
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words.\nPlease, no running in the corridor.\nPlease ___ in the corridor.",
+            "answers": ["do not run", "don't run"],
+            "explanation": "O imperativo negativo transforma a proibição em instrução direta.",
+            "rule": "do not + verbo",
+            "example": "Please do not shout.",
+            "maxWords": 3,
+            "id": "u6-p5-C-1"
+          },
+          {
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words so that it has the same meaning. Write only the missing words.\nThe news surprised me.\nI was ___ the news.",
+            "answers": ["surprised by", "surprised at"],
+            "explanation": "Surprised descreve o sentimento da pessoa; by introduz a causa.",
+            "rule": "be + adjetivo em -ed",
+            "example": "I was surprised by the result.",
+            "maxWords": 3,
+            "id": "u6-p5-C-2"
+          }
+        ]
+      }
+    }
+  ]
+}

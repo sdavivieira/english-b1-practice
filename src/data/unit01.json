@@ -1,0 +1,438 @@
+{
+  "id": "unit-1",
+  "title": "Unidade 1 · Communicating",
+  "description": "Revisão curta de Communicating. 5 partes, 3 variações e 2 questões por sessão. Exercícios inéditos baseados na apostila e no guia de revisão; a prova original desta unidade não está disponível.",
+  "sections": [
+    {
+      "id": "part-1",
+      "title": "Parte I · Listening",
+      "topic": "Conhecer pessoas, mostrar interesse e encerrar conversas",
+      "summary": "Identifique a intenção da fala: apresentar-se, pedir esclarecimento, demonstrar interesse ou encerrar uma conversa. Escolha uma resposta coerente com a situação. O texto é original e a voz é sintética, produzida pelo navegador.",
+      "formula": "intenção da fala + contexto → resposta apropriada",
+      "examples": [
+        "Hello, I'm Rosa. I work with Amir.",
+        "Nice to meet you, Rosa. How long have you worked together?"
+      ],
+      "sourceParts": "Organização da revisão • Listening • não representa uma estrutura de prova original confirmada",
+      "variations": {
+        "A": [
+          {
+            "id": "u1-p1-A-1",
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "Hello, I'm Owen. I don't think we've met before.",
+            "options": [
+              "Hi Owen, I'm Priya. Nice to meet you.",
+              "It leaves from platform four.",
+              "I prefer the larger size."
+            ],
+            "answers": ["Hi Owen, I'm Priya. Nice to meet you."],
+            "explanation": "Owen está se apresentando. A resposta adequada também apresenta a outra pessoa e expressa prazer em conhecê-lo.",
+            "rule": "Ao conhecer alguém, responda à apresentação com seu nome e uma saudação apropriada.",
+            "example": "I'm Elena, your new neighbour. — Hello Elena, I'm Marcus. Nice to meet you."
+          },
+          {
+            "id": "u1-p1-A-2",
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "How do you know the host?",
+            "options": [
+              "It is made of paper.",
+              "We take the same evening class.",
+              "It closes at half past five."
+            ],
+            "answers": ["We take the same evening class."],
+            "explanation": "A pergunta quer saber qual é a relação com o anfitrião. Frequentar a mesma aula explica como as pessoas se conhecem.",
+            "rule": "How do you know someone? pergunta de onde ou de que situação você conhece essa pessoa.",
+            "example": "How do you know Carla? — We volunteer at the same charity."
+          }
+        ],
+        "B": [
+          {
+            "id": "u1-p1-B-1",
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "Have you got a minute to talk?",
+            "options": [
+              "The soup tastes wonderful.",
+              "It arrived in a brown envelope.",
+              "Yes, of course. What would you like to discuss?"
+            ],
+            "answers": ["Yes, of course. What would you like to discuss?"],
+            "explanation": "A pessoa pergunta se você tem tempo para conversar. A resposta confirma a disponibilidade e convida a pessoa a explicar o assunto.",
+            "rule": "Responda a um pedido de tempo indicando se pode conversar naquele momento.",
+            "example": "Can we talk for a moment? — Certainly. What is it about?"
+          },
+          {
+            "id": "u1-p1-B-2",
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "I need to leave now. My train goes in twenty minutes.",
+            "options": [
+              "All right. It was lovely talking to you.",
+              "It is on the top shelf.",
+              "The smaller one costs less."
+            ],
+            "answers": ["All right. It was lovely talking to you."],
+            "explanation": "A pessoa sinaliza que precisa encerrar a conversa. Uma despedida amigável reconhece essa necessidade e encerra a interação com educação.",
+            "rule": "Ao ouvir uma despedida, reconheça a saída e encerre a conversa de forma cordial.",
+            "example": "I must get back to work. — Of course. It was good to catch up."
+          }
+        ],
+        "C": [
+          {
+            "id": "u1-p1-C-1",
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "Sorry, could you say your surname again?",
+            "options": [
+              "I visit it once a month.",
+              "Certainly. It's Bennett.",
+              "The weather is usually warm."
+            ],
+            "answers": ["Certainly. It's Bennett."],
+            "explanation": "O pedido é para repetir o sobrenome. A resposta fornece essa informação novamente, em vez de responder sobre frequência ou clima.",
+            "rule": "Could you say ... again? é uma forma educada de pedir repetição.",
+            "example": "Could you repeat the name of your town? — Of course. It's Chester."
+          },
+          {
+            "id": "u1-p1-C-2",
+            "type": "choice",
+            "prompt": "Listen and choose the best reply.",
+            "audioText": "I've just started learning Italian.",
+            "options": [
+              "It is behind the reception desk.",
+              "The return ticket costs more.",
+              "Really? How are you finding it?"
+            ],
+            "answers": ["Really? How are you finding it?"],
+            "explanation": "A pessoa conta uma novidade pessoal. Demonstrar interesse e fazer uma pergunta relacionada mantém a conversa de forma natural.",
+            "rule": "Uma pergunta relacionada ao que a pessoa acabou de dizer ajuda a manter a conversa.",
+            "example": "I'm taking pottery lessons. — That sounds fun. What are you making?"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-2",
+      "title": "Parte II · Vocabulary",
+      "topic": "Adjetivos comuns e advérbios de frequência",
+      "summary": "Adjetivos descrevem pessoas, coisas e situações. Advérbios de frequência indicam com que regularidade uma ação acontece. Observe as pistas do contexto: uma atitude sem educação é rude; usually indica uma rotina frequente, enquanto rarely indica baixa frequência.",
+      "formula": "be + adjetivo • advérbio de frequência + verbo principal",
+      "examples": [
+        "The cake smells delicious.",
+        "We usually chat after class, but we rarely talk during the lesson."
+      ],
+      "sourceParts": "Organização da revisão • Vocabulary • não representa uma estrutura de prova original confirmada",
+      "variations": {
+        "A": [
+          {
+            "id": "u1-p2-A-1",
+            "type": "choice",
+            "prompt": "Everyone asked for another slice because the cake tasted ___.",
+            "options": ["delicious", "rude", "serious"],
+            "answers": ["delicious"],
+            "explanation": "Delicious descreve algo com sabor muito agradável. O fato de todos pedirem outra fatia confirma essa interpretação.",
+            "rule": "Delicious é um adjetivo usado para descrever comida ou bebida saborosa.",
+            "example": "The vegetable pie was delicious."
+          },
+          {
+            "id": "u1-p2-A-2",
+            "type": "choice",
+            "prompt": "He interrupted every speaker and laughed at their mistakes. His behaviour was ___.",
+            "options": ["delicious", "rude", "comfortable"],
+            "answers": ["rude"],
+            "explanation": "Interromper as pessoas e rir dos erros delas é um comportamento sem educação. Rude significa grosseiro ou mal-educado.",
+            "rule": "Rude descreve comportamento que desrespeita outras pessoas.",
+            "example": "It is rude to shout while somebody else is speaking."
+          }
+        ],
+        "B": [
+          {
+            "id": "u1-p2-B-1",
+            "type": "choice",
+            "prompt": "The talk repeated the same point for an hour. I found it ___.",
+            "options": ["bored", "bore", "boring"],
+            "answers": ["boring"],
+            "explanation": "O adjetivo descreve a palestra, que causou tédio. Boring descreve aquilo que provoca a sensação; bored descreve quem a sente.",
+            "rule": "boring = que causa tédio • bored = entediado",
+            "example": "The instructions were boring, so the audience looked bored."
+          },
+          {
+            "id": "u1-p2-B-2",
+            "type": "choice",
+            "prompt": "Please stop joking. This is a ___ problem and we need to discuss it carefully.",
+            "options": ["serious", "delicious", "silly"],
+            "answers": ["serious"],
+            "explanation": "O pedido para parar de brincar e discutir com cuidado indica um problema importante. Serious significa sério.",
+            "rule": "Serious descreve algo que exige atenção e não deve ser tratado como brincadeira.",
+            "example": "We had a serious conversation about the missing documents."
+          }
+        ],
+        "C": [
+          {
+            "id": "u1-p2-C-1",
+            "type": "choice",
+            "prompt": "On most weekdays I call my parents after dinner. I ___ call them at that time.",
+            "options": ["never", "hardly ever", "usually"],
+            "answers": ["usually"],
+            "explanation": "On most weekdays indica que isso acontece na maioria dos dias. Usually significa geralmente e combina com essa frequência.",
+            "rule": "Usually costuma vir antes do verbo principal: I usually call.",
+            "example": "She usually answers her messages in the evening."
+          },
+          {
+            "id": "u1-p2-C-2",
+            "type": "choice",
+            "prompt": "Marta checks that old email account only once or twice a year. She ___ checks it.",
+            "options": ["always", "rarely", "often"],
+            "answers": ["rarely"],
+            "explanation": "Uma ou duas vezes por ano é uma frequência muito baixa. Rarely significa raramente; always e often indicariam frequência maior.",
+            "rule": "Rarely indica baixa frequência e normalmente vem antes do verbo principal.",
+            "example": "I rarely send letters, but I write emails every day."
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-3",
+      "title": "Parte III · Word completion",
+      "topic": "Adjetivos e advérbios em contexto",
+      "summary": "Complete a palavra usando o contexto, a letra inicial e o número de letras. Escreva a palavra inteira, incluindo a primeira letra. Diferencie a descrição de uma pessoa ou situação de uma informação sobre frequência.",
+      "formula": "contexto + primeira letra + número de letras → palavra completa",
+      "examples": [
+        "The waiter was polite, not rude.",
+        "We rarely use that chat group now."
+      ],
+      "sourceParts": "Organização da revisão • Word completion • não representa uma estrutura de prova original confirmada",
+      "variations": {
+        "A": [
+          {
+            "id": "u1-p3-A-1",
+            "type": "text",
+            "prompt": "Write the whole nine-letter word. It starts with d.\nThis fresh bread tastes so ___ that I would like another piece.\nd________",
+            "answers": ["delicious"],
+            "explanation": "Delicious tem nove letras, começa com d e descreve o sabor agradável do pão. Escreva a palavra inteira.",
+            "rule": "Delicious descreve comida ou bebida de sabor muito agradável.",
+            "example": "The homemade biscuits were delicious."
+          },
+          {
+            "id": "u1-p3-A-2",
+            "type": "text",
+            "prompt": "Write the whole four-letter word. It starts with r.\nIt is ___ to ignore someone who is speaking directly to you.\nr___",
+            "answers": ["rude"],
+            "explanation": "Rude tem quatro letras e significa mal-educado. Ignorar alguém que fala diretamente com você é a pista do contexto.",
+            "rule": "It is rude to + verbo descreve uma ação considerada sem educação.",
+            "example": "It is rude to interrupt a guest."
+          }
+        ],
+        "B": [
+          {
+            "id": "u1-p3-B-1",
+            "type": "text",
+            "prompt": "Write the whole six-letter word. It starts with b.\nThe video had no interesting information; it was very ___.\nb_____",
+            "answers": ["boring"],
+            "explanation": "Boring descreve o vídeo que causa tédio. A forma bored descreveria uma pessoa que se sente entediada e tem somente cinco letras.",
+            "rule": "Use boring para a causa do tédio e bored para a pessoa que sente tédio.",
+            "example": "I stopped listening because the story was boring."
+          },
+          {
+            "id": "u1-p3-B-2",
+            "type": "text",
+            "prompt": "Write the whole seven-letter word. It starts with s.\nThe manager was not joking when she said the missing files were a ___ issue.\ns______",
+            "answers": ["serious"],
+            "explanation": "Serious tem sete letras e indica que o problema exige atenção. A expressão not joking reforça que o assunto é sério.",
+            "rule": "Serious pode descrever um problema ou uma conversa que exige atenção.",
+            "example": "We need to deal with this serious mistake today."
+          }
+        ],
+        "C": [
+          {
+            "id": "u1-p3-C-1",
+            "type": "text",
+            "prompt": "Write the whole seven-letter word. It starts with u.\nI take the same bus on most mornings. I ___ take the 7:40 bus.\nu______",
+            "answers": ["usually"],
+            "explanation": "Usually significa geralmente. Most mornings mostra que o ônibus das 7h40 faz parte de uma rotina frequente.",
+            "rule": "Coloque usually antes do verbo principal: I usually take.",
+            "example": "We usually meet at the café opposite the library."
+          },
+          {
+            "id": "u1-p3-C-2",
+            "type": "text",
+            "prompt": "Write the whole six-letter word. It starts with r.\nWe speak on the phone only once a year, so we ___ phone each other.\nr_____",
+            "answers": ["rarely"],
+            "explanation": "Rarely tem seis letras e indica que a ação quase não acontece. Uma ligação por ano é a pista para essa baixa frequência.",
+            "rule": "Rarely significa raramente e normalmente aparece antes do verbo principal.",
+            "example": "My uncle rarely uses social media."
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-4",
+      "title": "Parte IV · Grammar",
+      "topic": "Question forms; present simple e present continuous",
+      "summary": "Use do/does para perguntas com verbos principais no present simple; depois do auxiliar, o verbo fica na forma base. Com be, inverta o próprio verbo e o sujeito. O present simple indica hábitos, fatos e estados; am/is/are + verbo-ing indica uma ação em andamento. Em perguntas nas quais who é o sujeito, normalmente não se acrescenta do/does.",
+      "formula": "Wh-word + do/does + sujeito + verbo? • be + sujeito? • am/is/are + verbo-ing",
+      "examples": [
+        "Why does Hugo send so many messages?",
+        "The group normally meets online, but today we are meeting in person.",
+        "Who organises the monthly discussion?"
+      ],
+      "sourceParts": "Organização da revisão • Grammar • conteúdos da unidade, sem prova original disponível",
+      "variations": {
+        "A": [
+          {
+            "id": "u1-p4-A-1",
+            "type": "choice",
+            "prompt": "Where ___ your cousin live?",
+            "options": ["does", "is", "do"],
+            "answers": ["does"],
+            "explanation": "Your cousin corresponde a he ou she. A pergunta no present simple usa does antes do sujeito, e live permanece na forma base.",
+            "rule": "Where + does + sujeito singular + verbo na forma base?",
+            "example": "Where does your aunt work?"
+          },
+          {
+            "id": "u1-p4-A-2",
+            "type": "choice",
+            "prompt": "___ you busy right now, or can we talk?",
+            "options": ["Do", "Are", "Does"],
+            "answers": ["Are"],
+            "explanation": "Busy é um adjetivo usado com be. A pergunta inverte are e you; não usamos do para perguntar Are you busy?",
+            "rule": "Are + you + adjetivo?",
+            "example": "Are you free after the workshop?"
+          }
+        ],
+        "B": [
+          {
+            "id": "u1-p4-B-1",
+            "type": "choice",
+            "prompt": "Our messages usually ___ within a few seconds.",
+            "options": ["arrives", "is arriving", "arrive"],
+            "answers": ["arrive"],
+            "explanation": "Usually indica uma ocorrência habitual. O sujeito messages é plural, então usamos arrive sem -s no present simple.",
+            "rule": "sujeito plural + verbo na forma base para hábitos e fatos",
+            "example": "These emails usually arrive before breakfast."
+          },
+          {
+            "id": "u1-p4-B-2",
+            "type": "choice",
+            "prompt": "Please wait; Maya ___ a voice message at the moment.",
+            "options": ["is recording", "records", "record"],
+            "answers": ["is recording"],
+            "explanation": "At the moment indica que a gravação está acontecendo agora. Com Maya, usamos is + recording no present continuous.",
+            "rule": "sujeito singular + is + verbo-ing",
+            "example": "Nico is recording a short greeting now."
+          }
+        ],
+        "C": [
+          {
+            "id": "u1-p4-C-1",
+            "type": "choice",
+            "prompt": "I ___ what that symbol means, so I can explain it.",
+            "options": ["am knowing", "know", "knowing"],
+            "answers": ["know"],
+            "explanation": "Know é um verbo de estado e, neste sentido, normalmente não é usado no contínuo. A forma correta é I know.",
+            "rule": "Verbos de estado como know normalmente usam present simple neste sentido.",
+            "example": "I know the meaning of that expression."
+          },
+          {
+            "id": "u1-p4-C-2",
+            "type": "choice",
+            "prompt": "Who ___ the class newsletter every Friday?",
+            "options": ["write", "is write", "writes"],
+            "answers": ["writes"],
+            "explanation": "Who é o sujeito da pergunta: queremos saber quem faz a ação. Na pergunta neutra usamos writes, sem acrescentar do ou does.",
+            "rule": "Who + verbo na terceira pessoa para perguntar pelo sujeito no present simple.",
+            "example": "Who manages the discussion group?"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-5",
+      "title": "Parte V · Sentence transformation",
+      "topic": "Reformular perguntas e frases no presente",
+      "summary": "Reescreva o trecho mantendo o sentido e usando a palavra obrigatória sem alterá-la. Em perguntas com verbos principais, observe do/does; no present continuous, preserve am/is/are. Nas negativas, contrações cadastradas são aceitas. Digite somente a lacuna, com no máximo três palavras.",
+      "formula": "does + sujeito + verbo? • is/are + verbo-ing • do/does not + verbo",
+      "examples": [
+        "What is Leo's job? → What does Leo do?",
+        "I have no information about the answer. → I do not know the answer."
+      ],
+      "sourceParts": "Organização da revisão • Sentence transformation • formato adaptado para estudo, sem prova original disponível",
+      "variations": {
+        "A": [
+          {
+            "id": "u1-p5-A-1",
+            "type": "text",
+            "prompt": "Complete the second question with no more than THREE words, keeping the same meaning. Use DOES without changing it. Write only the missing words.\nWhat is your sister's job?\nWhat ___ do?",
+            "answers": ["does your sister"],
+            "requiredWord": "does",
+            "maxWords": 3,
+            "explanation": "Para perguntar a profissão, What does your sister do? tem o mesmo objetivo que What is your sister's job? Usamos does com o sujeito singular your sister.",
+            "rule": "What + does + sujeito singular + do? pergunta a profissão.",
+            "example": "What does your neighbour do? — She is a designer."
+          },
+          {
+            "id": "u1-p5-A-2",
+            "type": "text",
+            "prompt": "Complete the question with no more than THREE words. Use SENDS without changing it. Write only the missing words.\nYou want to know the name of the person who sends these invitations.\nWho ___ these invitations?",
+            "answers": ["sends"],
+            "requiredWord": "sends",
+            "maxWords": 3,
+            "explanation": "A pergunta busca o sujeito que envia os convites. Usamos Who sends...?, sem acrescentar do ou does na pergunta neutra.",
+            "rule": "Who + verbo na terceira pessoa para perguntar quem realiza uma ação habitual.",
+            "example": "Who sends the weekly reminder?"
+          }
+        ],
+        "B": [
+          {
+            "id": "u1-p5-B-1",
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words, keeping the same meaning. Use PREPARING without changing it. Write only the missing words.\nMaya is in the middle of preparing a video call.\nMaya ___ a video call now.",
+            "answers": ["is preparing", "is currently preparing"],
+            "requiredWord": "preparing",
+            "maxWords": 3,
+            "explanation": "In the middle of preparing indica uma ação em andamento. Com Maya usamos is preparing. Is currently preparing também é válido: currently significa neste momento.",
+            "rule": "is + verbo-ing para ação em andamento com sujeito singular",
+            "example": "The group is preparing a welcome message now."
+          },
+          {
+            "id": "u1-p5-B-2",
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words, keeping the same meaning. Use USE without changing it. Write only the missing words.\nNina never uses that chat app.\nNina ___ that chat app.",
+            "answers": ["does not use", "doesn't use", "doesn't ever use"],
+            "requiredWord": "use",
+            "maxWords": 3,
+            "explanation": "A ausência habitual de uso pode ser expressa com does not use ou doesn't use. Depois de does, use fica sem -s.",
+            "rule": "sujeito singular + does not / doesn't + verbo na forma base",
+            "example": "Omar does not use that website."
+          }
+        ],
+        "C": [
+          {
+            "id": "u1-p5-C-1",
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words, keeping the same meaning. Use STUDYING without changing it. Write only the missing words.\nWe are studying in the library at this moment.\nWe ___ in the library right now.",
+            "answers": ["are studying", "are currently studying"],
+            "requiredWord": "studying",
+            "maxWords": 3,
+            "explanation": "At this moment e right now indicam o momento atual. Com we, o present continuous usa are studying.",
+            "rule": "we + are + verbo-ing",
+            "example": "We are studying together this afternoon."
+          },
+          {
+            "id": "u1-p5-C-2",
+            "type": "text",
+            "prompt": "Complete the second sentence with no more than THREE words, keeping the same meaning. Use KNOW without changing it. Write only the missing words.\nI have no idea what the password is.\nI ___ the password.",
+            "answers": ["do not know", "don't know"],
+            "requiredWord": "know",
+            "maxWords": 3,
+            "explanation": "Have no idea expressa falta de conhecimento. Usamos do not know ou don't know, pois know descreve um estado neste sentido.",
+            "rule": "I + do not / don't + verbo na forma base",
+            "example": "I do not know the new access code."
+          }
+        ]
+      }
+    }
+  ]
+}
