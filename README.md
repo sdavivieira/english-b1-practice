@@ -2,6 +2,8 @@
 
 Revisão direta para a prova de inglês: escolha a unidade, a parte e a variação; responda, confira a explicação e refaça os erros da sessão.
 
+[Abrir revisão no GitHub Pages](https://sdavivieira.github.io/english-b1-practice/) · [Ver execuções do GitHub Actions](https://github.com/sdavivieira/english-b1-practice/actions/workflows/deploy.yml)
+
 ## Executar
 
 Requer Node.js 22.12+ (testado com Node 24) e npm.

@@ -179,6 +179,8 @@ test('layout em 320 pixels com texto ampliado continua acessível', async ({
   await page.addInitScript(() => {
     document.addEventListener('DOMContentLoaded', () => {
       document.documentElement.style.fontSize = '32px';
+      // Exercise the fallback font used when Segoe UI is unavailable (Linux CI).
+      document.documentElement.style.fontFamily = 'Arial, sans-serif';
     });
   });
   await page.goto('/');

@@ -20,7 +20,7 @@ A voz sintética depende das vozes instaladas e dos recursos do navegador. O ró
 
 As 360 questões passaram por revisão de conteúdo e checagens estruturais. Foram corrigidas alternativas ambíguas, equivalências imprecisas e variantes textuais válidas. Isso não implica cobertura exaustiva do livro: cada sessão contém dois itens de revisão.
 
-O build emitiu avisos de anotação em uma dependência e tamanho do bundle, sem falha de compilação. O arquivo independente tem aproximadamente 590 KB. Nenhum material original foi incluído no build, e não houve push ou publicação.
+O build emitiu avisos de anotação em uma dependência e tamanho do bundle, sem falha de compilação. O arquivo independente tem aproximadamente 590 KB. Nenhum material original foi incluído no build. Essa validação local antecedeu o primeiro envio ao GitHub.
 
 ## Auditoria ampliada
 
@@ -41,3 +41,9 @@ Casos adicionais: armazenamento bloqueado; ausência, falha e cancelamento da s�
 | `src/styles.css`, `.skip-link`               | Baixa     | Link oculto por posição fixa aparecia sobre o cabeçalho com texto ampliado; ocultação passou a acompanhar a própria altura.   |
 
 Nenhum defeito bloqueante conhecido permaneceu nos cenários verificados. As verificações não provam ausência absoluta de erros. Respostas abertas inéditas fora do gabarito ainda exigem conferência manual. Eventos de voz foram simulados para verificar controles e tratamento de falhas; não se afirma conferência auditiva em dispositivos reais.
+
+## Validação no GitHub Actions — 2026-12-08
+
+A primeira execução em Linux identificou rolagem horizontal de 2 pixels no título inicial em 320 pixels com texto ampliado a 200%. O problema foi reproduzido localmente com Arial e corrigido permitindo a quebra do título. O teste passou a usar essa fonte alternativa e continua exigindo largura máxima de 320 pixels. Os quatro testes direcionados de layout e teclado passaram após a correção.
+
+O workflow testa o build de produção, gera e testa o HTML independente e só publica após testes, lint e formatação aprovados. O resultado de cada execução está disponível no [GitHub Actions](https://github.com/sdavivieira/english-b1-practice/actions/workflows/deploy.yml).

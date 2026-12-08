@@ -1,5 +1,9 @@
 # Changelog
 
+## Correção de layout no CI — 2026-12-08
+
+Título da página inicial permite quebra com texto ampliado a 200% em telas de 320 pixels. O teste agora usa a fonte alternativa Arial para reproduzir a diferença entre Windows e Linux que causava 2 pixels de rolagem horizontal. Mantido o limite de largura do teste.
+
 ## Preparação para GitHub Pages — 2026-12-07
 
 Workflow inclui conferência de formatação e geração do arquivo offline exigido pelos testes. No CI, os testes de navegador usam o build de produção. Publicação manual pelo workflow `Deploy Pages`.
